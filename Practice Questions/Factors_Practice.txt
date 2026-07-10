@@ -1,0 +1,37 @@
+Factors — 10 Practice Questions
+============================================================
+
+
+Q1. Factors of 72?
+
+Q2. Sum of factors of 60?
+
+Q3. Perfect square factors of 720?
+
+Q4. Product of factors of 24?
+
+Q5. Why perfect squares have odd factor count?
+
+Q6. Factors of 100?
+
+Q7. Sum of factors of prime p?
+
+Q8. Product formula derivation?
+
+Q9. Even factors of 60?
+
+Q10. Additional practice on Factors: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 72=2³·3² → 4·3=12.
+Q2: 60=2²·3·5 → 7·4·6=168.
+Q3: 720=2⁴·3²·5; choose even exps → 3·2·1=6.
+Q4: 24=2³·3, d=8 → 24⁴.
+Q5: Middle divisor √N is unpaired.
+Q6: 9.
+Q7: 1+p.
+Q8: Pair each d with N/d.
+Q9: 8.
+Q10: Apply the primary formula for this topic and verify with a second method.

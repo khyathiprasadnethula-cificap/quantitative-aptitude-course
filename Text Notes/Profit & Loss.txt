@@ -1,0 +1,90 @@
+Profit & Loss — STUDY NOTES
+============================================================
+Module: Module 5: Profit & Loss
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute CP, SP, profit%, loss%
+  • Handle marked price and multiple articles
+
+INTRODUCTION
+------------------------------
+Profit & Loss puts percentages into commercial context. Master the base (CP), and everything else follows.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Definitions
+  CP=cost price, SP=selling price, MP=marked price
+
+▶ Profit/Loss
+  Profit=SP−CP, Loss=CP−SP; % on CP
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Profit%: (SP−CP)/CP·100
+  • Loss%: (CP−SP)/CP·100
+  • SP: CP·(1±r/100)
+  • CP: SP/(1±r/100)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Selling two items at same SP, one at r% profit and one at r% loss → always loss = r²/100 %
+  ✓ Gain% = (goods left/goods sold)·100 for false-weight problems
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: CP=200, SP=250. Profit%?
+Solution: 25%.
+
+Example 2: SP=₹480 with 20% loss. CP?
+Solution: 480/0.8=600.
+
+Example 3: Sold two items at ₹100 each, +25% & −25%. Net?
+Solution: Loss 6.25%.
+
+Example 4: Marked price 500, discount 10%, profit 20%. CP?
+Solution: MP·0.9=CP·1.2 → CP=375.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Computing % on SP
+  ✗ Ignoring the same-SP loss trick
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Retail pricing, e-commerce, resale platforms
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Same SP dual sale loss?
+A1. r²/100 %.
+
+Q2. If gain=CP, SP=?
+A2. 2·CP.
+
+Q3. Dishonest dealer with 10% short weight?
+A3. Gain=100/(90)·100−100=11.11%.
+
+Q4. Convert profit on SP to CP?
+A4. p/(100−p)·100.
+
+Q5. Why % always on CP?
+A5. CP is invested capital.
+
+QUICK SUMMARY
+------------------------------
+  ★ % always on CP
+  ★ Same-SP trick
+  ★ Reverse from SP
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

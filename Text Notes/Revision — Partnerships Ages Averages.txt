@@ -1,0 +1,41 @@
+Revision — Partnerships Ages Averages
+============================================================
+
+
+## Partnerships
+----------------------------------------
+Key Formulas:
+  • Share: Profit·(C_i·T_i)/Σ(C·T)
+  • Working partner: Salary + share
+Shortcut Tricks:
+  ✓ Convert months, then multiply
+  ✓ Deduct salaries before splitting
+One-liner Summary:
+  ★ Split by C×T
+  ★ Handle salaries first
+
+## Ages
+----------------------------------------
+Key Formulas:
+  • Basic: Present + t = Future age
+  • Ratio equation: (ax − t)/(bx − t) = m/n
+Shortcut Tricks:
+  ✓ Assign variables to present ages, translate word to equation
+One-liner Summary:
+  ★ Set up equations
+  ★ Watch time shifts
+  ★ Use ratios wisely
+
+## Averages
+----------------------------------------
+Key Formulas:
+  • Average: Sum/Count
+  • Weighted: Σwx/Σw
+  • Replacement: Avg change = (new−old)/n
+Shortcut Tricks:
+  ✓ Avg speed for equal distances = 2xy/(x+y)
+  ✓ Avg of consecutive integers = mean of first & last
+One-liner Summary:
+  ★ Sum/Count
+  ★ Weighted for mixes
+  ★ Harmonic for equal-distance speeds

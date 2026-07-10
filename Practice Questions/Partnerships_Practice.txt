@@ -1,0 +1,37 @@
+Partnerships — 10 Practice Questions
+============================================================
+
+
+Q1. A invests 5000 for 12 mo, B 8000 for 9 mo. Profit 3700. Shares?
+
+Q2. A ₹40k, B ₹60k for a year; profit ₹25k. A's share?
+
+Q3. A ₹10k full year, B ₹15k for 8 mo, profit ₹4200. B?
+
+Q4. Working partner gets 10% salary of ₹20000 profit, rest split by capital 2:3. A(working)?
+
+Q5. Why capital×time?
+
+Q6. Working partner benefit?
+
+Q7. If capitals equal, time 1:2?
+
+Q8. Two partners same C×T?
+
+Q9. Real risks?
+
+Q10. Additional practice on Partnerships: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 5·12:8·9=60:72=5:6 → A=1500? Let's redo: 60+72=132; A=3700·60/132≈1682; B≈2018.
+Q2: 2:3 → 10000.
+Q3: 10·12:15·8=120:120=1:1 → 2100.
+Q4: 2000 + 18000·2/5 = 9200.
+Q5: Reflects opportunity cost.
+Q6: Extra salary/commission.
+Q7: 1:2.
+Q8: 1:1.
+Q9: Liability, dispute over shares.
+Q10: Apply the primary formula for this topic and verify with a second method.

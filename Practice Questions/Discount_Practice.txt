@@ -1,0 +1,37 @@
+Discount — 10 Practice Questions
+============================================================
+
+
+Q1. MP=800, discount 25%. SP?
+
+Q2. Successive discounts 10% & 20%?
+
+Q3. MP=500, two discounts 20% & 10%. SP?
+
+Q4. Discount 20%, still 25% profit. MP:CP?
+
+Q5. Two successive 10% discounts?
+
+Q6. MP is 40% above CP; discount 20%. Profit?
+
+Q7. Best of two: 25% or 10%+15%?
+
+Q8. Discount base?
+
+Q9. Retailer strategy?
+
+Q10. Additional practice on Discount: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 600.
+Q2: 28%.
+Q3: 500·0.8·0.9=360.
+Q4: MP·0.8=CP·1.25 → MP:CP=125:80=25:16.
+Q5: 19%.
+Q6: 1.4·0.8−1=12%.
+Q7: 25% (10+15−1.5=23.5).
+Q8: MP.
+Q9: High MP with discount signals value.
+Q10: Apply the primary formula for this topic and verify with a second method.

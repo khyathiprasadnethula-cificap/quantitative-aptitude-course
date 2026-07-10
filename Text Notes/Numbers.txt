@@ -1,0 +1,109 @@
+Numbers — STUDY NOTES
+============================================================
+Module: Module 1: Number Systems
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Classify numbers (natural, whole, integers, rationals, irrationals, reals)
+  • Identify prime, composite, even, odd, and co-prime numbers
+  • Apply divisibility rules from 2 to 19
+  • Solve placement-level problems on number properties
+
+INTRODUCTION
+------------------------------
+Numbers are the foundation of quantitative aptitude. A firm grip on classifications, divisibility rules, and number properties speeds up solving in every other chapter.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Classification of Numbers
+  Natural (1,2,3…), Whole (0,1,2…), Integers (…-2,-1,0,1,2…), Rational (p/q, q≠0), Irrational (√2, π), Real (rational+irrational), Complex (a+ib).
+
+▶ Prime & Composite
+  A prime has exactly two factors: 1 and itself. 1 is neither prime nor composite. There are 25 primes below 100. Two primes whose HCF is 1 are called co-prime.
+
+▶ Even, Odd, Co-prime
+  Even = 2k, Odd = 2k+1. Co-prime numbers have HCF 1 (e.g., 8 and 15).
+
+▶ Face Value vs Place Value
+  Face value of a digit = the digit itself. Place value = digit × positional weight.
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Sum of first n naturals: n(n+1)/2
+  • Sum of squares: n(n+1)(2n+1)/6
+  • Sum of cubes: [n(n+1)/2]²
+  • Sum of first n odd numbers: n²
+  • Sum of first n even numbers: n(n+1)
+  • Number of factors: (a+1)(b+1)(c+1)…  (for N = p^a·q^b·r^c)
+  • Sum of factors: ((p^(a+1)-1)/(p-1))·…
+  • Product of factors: N^(d/2)  (d = number of factors)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Divisible by 3: sum of digits divisible by 3
+  ✓ Divisible by 4: last two digits divisible by 4
+  ✓ Divisible by 8: last three digits divisible by 8
+  ✓ Divisible by 9: sum of digits divisible by 9
+  ✓ Divisible by 11: (sum of digits at odd places) − (sum at even places) divisible by 11
+  ✓ Divisible by 7: double last digit, subtract from remaining number; repeat
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Find the number of factors of 360.
+Solution: 360 = 2³·3²·5¹ → factors = (3+1)(2+1)(1+1) = 24.
+
+Example 2: Sum of first 50 natural numbers?
+Solution: 50·51/2 = 1275.
+
+Example 3: Is 1001 divisible by 11?
+Solution: (1+0) − (0+1) = 0 → yes.
+
+Example 4: Find the smallest 4-digit number divisible by 24.
+Solution: 1000/24 = 41.6… → 42·24 = 1008.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Treating 1 as a prime
+  ✗ Confusing face value and place value
+  ✗ Forgetting 2 is the only even prime
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Barcode/ISBN check digits use divisibility
+  • Cryptography (RSA) relies on prime factorization
+  • Hashing and load balancing use modular arithmetic
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Why is 1 not a prime number?
+A1. Because primes must have exactly two distinct positive divisors.
+
+Q2. Find the unit digit of 7^105.
+A2. Cycle of 7: 7,9,3,1 (length 4). 105 mod 4 = 1 → 7.
+
+Q3. How many primes are below 100?
+A3. 25.
+
+Q4. Product of factors of 36?
+A4. 36 = 2²·3² → 9 factors → 36^(9/2) = 36^4.5.
+
+Q5. Highest power of 5 in 100!?
+A5. ⌊100/5⌋+⌊100/25⌋+⌊100/125⌋ = 20+4+0 = 24.
+
+QUICK SUMMARY
+------------------------------
+  ★ Know classifications and divisibility cold
+  ★ Memorize factor-count and factor-sum formulas
+  ★ Use unit-digit cycles for large powers
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

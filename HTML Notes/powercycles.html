@@ -1,0 +1,266 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Cycles - Study Material</title>
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+<div class="max-w-5xl mx-auto p-6">
+
+    <!-- Header -->
+    <div class="bg-blue-700 text-white rounded-lg p-6 mb-6">
+        <h1 class="text-4xl font-bold">Power Cycles</h1>
+        <p class="mt-2 text-lg">Quantitative Aptitude - Study Material</p>
+    </div>
+
+    <!-- Learning Objectives -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">Learning Objectives</h2>
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Understand the concept of power cycles.</li>
+            <li>Learn repeating patterns of unit digits.</li>
+            <li>Find the last digit of large powers quickly.</li>
+            <li>Use shortcut techniques for aptitude exams.</li>
+            <li>Improve calculation speed.</li>
+        </ul>
+    </div>
+
+    <!-- Introduction -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">Introduction</h2>
+
+        <p>
+            Power cycles are repeating patterns in the last digit of numbers
+            when raised to successive powers. These patterns help solve
+            aptitude questions involving large exponents without lengthy calculations.
+        </p>
+    </div>
+
+    <!-- Key Concepts -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-4">
+            Common Power Cycles
+        </h2>
+
+        <table class="w-full border">
+
+            <thead>
+                <tr class="bg-blue-700 text-white">
+                    <th class="border p-3">Base</th>
+                    <th class="border p-3">Power Cycle</th>
+                    <th class="border p-3">Cycle Length</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="border p-3">2</td>
+                    <td class="border p-3">2, 4, 8, 6</td>
+                    <td class="border p-3">4</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">3</td>
+                    <td class="border p-3">3, 9, 7, 1</td>
+                    <td class="border p-3">4</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">4</td>
+                    <td class="border p-3">4, 6</td>
+                    <td class="border p-3">2</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">5</td>
+                    <td class="border p-3">5</td>
+                    <td class="border p-3">1</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">6</td>
+                    <td class="border p-3">6</td>
+                    <td class="border p-3">1</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">7</td>
+                    <td class="border p-3">7, 9, 3, 1</td>
+                    <td class="border p-3">4</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">8</td>
+                    <td class="border p-3">8, 4, 2, 6</td>
+                    <td class="border p-3">4</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">9</td>
+                    <td class="border p-3">9, 1</td>
+                    <td class="border p-3">2</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Formula Box -->
+    <div class="bg-yellow-100 border-l-4 border-yellow-500 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold mb-3">
+            Formula / Method
+        </h2>
+
+        <ol class="list-decimal ml-6 space-y-2">
+            <li>Take the last digit of the base.</li>
+            <li>Find the corresponding power cycle.</li>
+            <li>Divide the exponent by the cycle length.</li>
+            <li>Use the remainder to determine the unit digit.</li>
+            <li>If the remainder is 0, take the last number of the cycle.</li>
+        </ol>
+
+    </div>
+
+    <!-- Solved Examples -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-4">
+            Solved Examples
+        </h2>
+
+        <div class="space-y-4">
+
+            <div class="bg-gray-100 rounded p-4">
+                <h3 class="font-semibold">Example 1</h3>
+                <p><strong>Find the last digit of 2¹⁵.</strong></p>
+                <p>Cycle = 2,4,8,6</p>
+                <p>15 ÷ 4 = remainder 3</p>
+                <p>3rd element = 8</p>
+                <p><strong>Answer: 8</strong></p>
+            </div>
+
+            <div class="bg-gray-100 rounded p-4">
+                <h3 class="font-semibold">Example 2</h3>
+                <p><strong>Find the last digit of 7²⁰.</strong></p>
+                <p>Cycle = 7,9,3,1</p>
+                <p>20 ÷ 4 = remainder 0</p>
+                <p>Take the last element of the cycle.</p>
+                <p><strong>Answer: 1</strong></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Shortcut Techniques -->
+    <div class="bg-green-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-green-700 mb-3">
+            Shortcut Techniques
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Memorize power cycles for digits 2 to 9.</li>
+            <li>Numbers ending in 0, 1, 5 and 6 always have the same unit digit.</li>
+            <li>Reduce the base to its last digit before solving.</li>
+            <li>Remember: remainder 0 means the last element of the cycle.</li>
+        </ul>
+
+    </div>
+
+    <!-- Common Mistakes -->
+    <div class="bg-red-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-red-700 mb-3">
+            Common Mistakes
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Using the full base instead of its last digit.</li>
+            <li>Ignoring the cycle length.</li>
+            <li>Incorrectly using remainder 0 as the first element.</li>
+            <li>Forgetting special cases like 5 and 6.</li>
+        </ul>
+
+    </div>
+
+    <!-- Real World Applications -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">
+            Real World Applications
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Cryptography</li>
+            <li>Programming algorithms</li>
+            <li>Modular arithmetic</li>
+            <li>Competitive coding</li>
+            <li>Placement aptitude tests</li>
+        </ul>
+
+    </div>
+
+    <!-- Placement Tips -->
+    <div class="bg-indigo-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-indigo-700 mb-3">
+            Placement Tips
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Memorize all common power cycles.</li>
+            <li>Practice finding unit digits daily.</li>
+            <li>Always identify the cycle length first.</li>
+            <li>Use shortcuts to save time in exams.</li>
+        </ul>
+
+    </div>
+
+    <!-- Interview Questions -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">
+            Placement Interview Questions
+        </h2>
+
+        <ol class="list-decimal ml-6 space-y-2">
+            <li>What is a power cycle?</li>
+            <li>Why do power cycles repeat?</li>
+            <li>How do you find the last digit of a large power?</li>
+            <li>What is the cycle length of 3?</li>
+            <li>What is the unit digit of 9²⁵?</li>
+        </ol>
+
+    </div>
+
+    <!-- Quick Summary -->
+    <div class="bg-blue-700 text-white rounded-lg p-6">
+
+        <h2 class="text-2xl font-bold mb-3">
+            Quick Summary
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Power cycles determine the last digit of large powers.</li>
+            <li>Most cycles repeat every 2 or 4 terms.</li>
+            <li>Memorizing cycles improves speed and accuracy.</li>
+            <li>Power cycle questions are common in placement exams.</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+```

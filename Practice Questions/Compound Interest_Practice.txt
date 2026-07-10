@@ -1,0 +1,37 @@
+Compound Interest — 10 Practice Questions
+============================================================
+
+
+Q1. P=10000, R=10%, T=2. CI?
+
+Q2. Half-yearly at 10% for 1 yr on 1000?
+
+Q3. Sum doubles in 5 yrs; time to become 8×?
+
+Q4. CI−SI for 2 yrs, P=8000, R=5%?
+
+Q5. Rule of 72?
+
+Q6. Why CI > SI?
+
+Q7. Effective rate quarterly at 8%?
+
+Q8. Sum doubles in n yrs CI; 4× in?
+
+Q9. CI on ₹1 at 100% for 1 yr, ∞ compounding?
+
+Q10. Additional practice on Compound Interest: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 2100.
+Q2: 1000·1.05²=1102.5 → CI=102.5.
+Q3: 2³ so 15 yrs.
+Q4: 8000·(0.05)²=20.
+Q5: Yrs to double ≈ 72/R.
+Q6: Interest on interest.
+Q7: (1+0.02)^4 −1 ≈8.24%.
+Q8: 2n.
+Q9: e−1 ≈1.718.
+Q10: Apply the primary formula for this topic and verify with a second method.

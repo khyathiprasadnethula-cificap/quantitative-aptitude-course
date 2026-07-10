@@ -1,0 +1,92 @@
+Factors — STUDY NOTES
+============================================================
+Module: Module 3: LCM & HCF
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Count and sum factors
+  • Identify perfect squares
+
+INTRODUCTION
+------------------------------
+Factor arithmetic underlies divisor problems and number-theory MCQs.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Prime factorization
+  N = p^a·q^b·r^c
+
+▶ Perfect square
+  All exponents even; odd count of factors
+
+▶ Perfect cube
+  All exponents divisible by 3
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • # factors: (a+1)(b+1)(c+1)
+  • Sum of factors: (p^(a+1)−1)/(p−1)·…
+  • Product of factors: N^(d/2)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Even factors = total − odd factors; odd factors count uses non-2 primes only
+  ✓ # ways to write N as product of two = ⌈d/2⌉
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Factors of 72?
+Solution: 72=2³·3² → 4·3=12.
+
+Example 2: Sum of factors of 60?
+Solution: 60=2²·3·5 → 7·4·6=168.
+
+Example 3: Perfect square factors of 720?
+Solution: 720=2⁴·3²·5; choose even exps → 3·2·1=6.
+
+Example 4: Product of factors of 24?
+Solution: 24=2³·3, d=8 → 24⁴.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Missing +1
+  ✗ Forgetting perfect square handling
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Cryptography, hash bucketing, distribution problems
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Why perfect squares have odd factor count?
+A1. Middle divisor √N is unpaired.
+
+Q2. Factors of 100?
+A2. 9.
+
+Q3. Sum of factors of prime p?
+A3. 1+p.
+
+Q4. Product formula derivation?
+A4. Pair each d with N/d.
+
+Q5. Even factors of 60?
+A5. 8.
+
+QUICK SUMMARY
+------------------------------
+  ★ Prime factorization is king
+  ★ Use exponent rules
+  ★ Perfect squares → odd count
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

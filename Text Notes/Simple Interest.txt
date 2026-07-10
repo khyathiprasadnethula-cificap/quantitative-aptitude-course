@@ -1,0 +1,89 @@
+Simple Interest — STUDY NOTES
+============================================================
+Module: Module 6: Simple Interest & Compound Interest
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute SI
+  • Handle time-in-years, months, days
+
+INTRODUCTION
+------------------------------
+Simple Interest grows linearly. It's used for short-term loans and quick estimates.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Definition
+  Interest each period on original principal only
+
+▶ Amount
+  A = P + SI
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • SI: P·R·T/100
+  • Rate: SI·100/(P·T)
+  • Time: SI·100/(P·R)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ If sum doubles in n yrs at SI, R = 100/n
+  ✓ Two rates over two periods: split and add
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: P=5000, R=8%, T=3. SI?
+Solution: 1200.
+
+Example 2: Sum doubles in 8 yrs at SI. Rate?
+Solution: 12.5%.
+
+Example 3: P=?, SI=1500, R=10%, T=3?
+Solution: 5000.
+
+Example 4: Amount = 6600, SI=1600, T=4. R?
+Solution: P=5000, R=1600·100/(5000·4)=8%.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Using months without converting
+  ✗ Forgetting amount vs SI
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Personal loans, bond coupons, discount notes
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. SI vs CI difference for 2 yrs?
+A1. P·R²/10000.
+
+Q2. Sum triples in 12 yrs SI?
+A2. R=200/12≈16.67%.
+
+Q3. If SI=P?
+A3. R·T=100.
+
+Q4. Time for money to grow 50%?
+A4. 50=R·T.
+
+Q5. SI on ₹1000 at 5% for 6 months?
+A5. ₹25.
+
+QUICK SUMMARY
+------------------------------
+  ★ Linear growth
+  ★ Watch units
+  ★ Doubling: R=100/n
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

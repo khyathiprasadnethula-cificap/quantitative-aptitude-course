@@ -1,0 +1,276 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remainder Cycles - Study Material</title>
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+<div class="max-w-5xl mx-auto p-6">
+
+    <!-- Header -->
+    <div class="bg-blue-700 text-white rounded-lg p-6 mb-6">
+        <h1 class="text-4xl font-bold">Remainder Cycles</h1>
+        <p class="mt-2 text-lg">Quantitative Aptitude - Study Material</p>
+    </div>
+
+    <!-- Learning Objectives -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">Learning Objectives</h2>
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Understand the concept of remainder cycles.</li>
+            <li>Find remainders of large powers using cyclicity.</li>
+            <li>Apply modular arithmetic in aptitude problems.</li>
+            <li>Use shortcut techniques to solve remainder questions quickly.</li>
+            <li>Improve problem-solving speed for placement exams.</li>
+        </ul>
+    </div>
+
+    <!-- Introduction -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">Introduction</h2>
+        <p>
+            A remainder cycle is the repeating sequence of remainders obtained
+            when powers of a number are divided by a fixed divisor. Identifying
+            these repeating patterns helps solve large exponent problems efficiently.
+        </p>
+    </div>
+
+    <!-- Key Concepts -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-4">
+            Key Concepts
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-4">
+
+            <div class="border rounded p-4">
+                <h3 class="font-semibold">Remainder</h3>
+                <p>The value left after division.</p>
+            </div>
+
+            <div class="border rounded p-4">
+                <h3 class="font-semibold">Cycle Length</h3>
+                <p>The number of repeating remainders in a pattern.</p>
+            </div>
+
+            <div class="border rounded p-4">
+                <h3 class="font-semibold">Modular Arithmetic</h3>
+                <p>A method used to simplify remainder calculations.</p>
+            </div>
+
+            <div class="border rounded p-4">
+                <h3 class="font-semibold">Repeating Pattern</h3>
+                <p>Remainders repeat after a fixed number of powers.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Formula Box -->
+    <div class="bg-yellow-100 border-l-4 border-yellow-500 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold mb-3">
+            Shortcut Method
+        </h2>
+
+        <ol class="list-decimal ml-6 space-y-2">
+            <li>Identify the repeating remainder cycle.</li>
+            <li>Find the cycle length.</li>
+            <li>Divide the exponent by the cycle length.</li>
+            <li>Use the remainder to locate the required remainder.</li>
+            <li>If the remainder is 0, choose the last element of the cycle.</li>
+        </ol>
+
+    </div>
+
+    <!-- Example Table -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-4">
+            Example: Powers of 2 divided by 5
+        </h2>
+
+        <table class="w-full border">
+
+            <thead>
+                <tr class="bg-blue-700 text-white">
+                    <th class="border p-3">Power</th>
+                    <th class="border p-3">Value</th>
+                    <th class="border p-3">Remainder</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td class="border p-3">2¹</td>
+                    <td class="border p-3">2</td>
+                    <td class="border p-3">2</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">2²</td>
+                    <td class="border p-3">4</td>
+                    <td class="border p-3">4</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">2³</td>
+                    <td class="border p-3">8</td>
+                    <td class="border p-3">3</td>
+                </tr>
+
+                <tr>
+                    <td class="border p-3">2⁴</td>
+                    <td class="border p-3">16</td>
+                    <td class="border p-3">1</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <p class="mt-4 font-semibold">
+            Cycle: 2 → 4 → 3 → 1 (Repeats every 4 powers)
+        </p>
+
+    </div>
+
+    <!-- Solved Examples -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-4">
+            Solved Examples
+        </h2>
+
+        <div class="space-y-4">
+
+            <div class="bg-gray-100 rounded p-4">
+                <h3 class="font-semibold">Example 1</h3>
+                <p><strong>Find the remainder when 2¹⁰ is divided by 5.</strong></p>
+                <p>Cycle Length = 4</p>
+                <p>10 ÷ 4 = remainder 2</p>
+                <p>Answer = Second element = <strong>4</strong></p>
+            </div>
+
+            <div class="bg-gray-100 rounded p-4">
+                <h3 class="font-semibold">Example 2</h3>
+                <p><strong>Find the remainder when 3⁷ is divided by 7.</strong></p>
+                <p>Cycle Length = 6</p>
+                <p>7 ÷ 6 = remainder 1</p>
+                <p>Answer = <strong>3</strong></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Shortcut Techniques -->
+    <div class="bg-green-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-green-700 mb-3">
+            Shortcut Techniques
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Memorize common remainder cycles.</li>
+            <li>Use modular arithmetic to reduce calculations.</li>
+            <li>Always determine the cycle length first.</li>
+            <li>Remember: remainder 0 means the last value of the cycle.</li>
+        </ul>
+
+    </div>
+
+    <!-- Common Mistakes -->
+    <div class="bg-red-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-red-700 mb-3">
+            Common Mistakes
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Ignoring the repeating pattern.</li>
+            <li>Using the wrong cycle length.</li>
+            <li>Forgetting the remainder 0 rule.</li>
+            <li>Not simplifying the exponent before solving.</li>
+        </ul>
+
+    </div>
+
+    <!-- Real World Applications -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">
+            Real World Applications
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Cryptography</li>
+            <li>Computer Science</li>
+            <li>Programming Competitions</li>
+            <li>Data Encryption</li>
+            <li>Number Theory</li>
+        </ul>
+
+    </div>
+
+    <!-- Placement Tips -->
+    <div class="bg-indigo-100 rounded-lg p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-indigo-700 mb-3">
+            Placement Tips
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Practice modular arithmetic regularly.</li>
+            <li>Memorize common remainder cycles.</li>
+            <li>Focus on identifying repeating patterns.</li>
+            <li>Apply shortcut methods to save time.</li>
+        </ul>
+
+    </div>
+
+    <!-- Interview Questions -->
+    <div class="bg-white rounded-lg shadow p-6 mb-6">
+
+        <h2 class="text-2xl font-bold text-blue-700 mb-3">
+            Placement Interview Questions
+        </h2>
+
+        <ol class="list-decimal ml-6 space-y-2">
+            <li>What is modular arithmetic?</li>
+            <li>Explain a remainder cycle with an example.</li>
+            <li>How do you determine the cycle length?</li>
+            <li>Why do remainder cycles repeat?</li>
+            <li>How are remainder cycles used in programming?</li>
+        </ol>
+
+    </div>
+
+    <!-- Quick Summary -->
+    <div class="bg-blue-700 text-white rounded-lg p-6">
+
+        <h2 class="text-2xl font-bold mb-3">
+            Quick Summary
+        </h2>
+
+        <ul class="list-disc ml-6 space-y-2">
+            <li>Remainder cycles simplify large exponent calculations.</li>
+            <li>Identify the repeating pattern and cycle length.</li>
+            <li>Use modular arithmetic for faster solutions.</li>
+            <li>Frequently asked in placement and aptitude exams.</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+```

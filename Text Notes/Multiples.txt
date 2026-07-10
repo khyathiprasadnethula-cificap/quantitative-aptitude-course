@@ -1,0 +1,90 @@
+Multiples — STUDY NOTES
+============================================================
+Module: Module 3: LCM & HCF
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Count multiples in a range
+  • Find common multiples
+
+INTRODUCTION
+------------------------------
+Multiples appear in many puzzle formats — from bell-ring intervals to divisor counting.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Definition
+  Multiples of n: n·1, n·2, n·3…
+
+▶ Count in range
+  ⌊b/n⌋ − ⌊(a−1)/n⌋
+
+▶ Common multiples
+  Multiples of LCM(a,b)
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Count multiples ≤ N: ⌊N/n⌋
+  • Common multiples ≤ N: ⌊N/LCM(a,b)⌋
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Use inclusion-exclusion for two divisors
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Multiples of 7 between 1 and 100?
+Solution: ⌊100/7⌋=14.
+
+Example 2: Common multiples of 4 and 6 ≤ 200?
+Solution: LCM=12; ⌊200/12⌋=16.
+
+Example 3: Numbers ≤ 300 divisible by 5 or 7?
+Solution: 60+42−8 = 94.
+
+Example 4: First 3-digit multiple of 17?
+Solution: ⌈100/17⌉=6 → 102.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Off-by-one when ends inclusive
+  ✗ Double counting
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Scheduling, warehouse binning, phone-alarm intervals
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Multiples of 6 between 50 and 200?
+A1. 33−8=25.
+
+Q2. Why LCM for common multiples?
+A2. Smallest common; higher ones are its multiples.
+
+Q3. Inclusion-exclusion formula?
+A3. |A|+|B|−|A∩B|.
+
+Q4. Multiples vs factors?
+A4. One counts up, other down.
+
+Q5. Odd multiples of 7 ≤ 100?
+A5. 7,21,35,49,63,77,91 → 7.
+
+QUICK SUMMARY
+------------------------------
+  ★ Count with floor
+  ★ LCM for common
+  ★ Inclusion-exclusion
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

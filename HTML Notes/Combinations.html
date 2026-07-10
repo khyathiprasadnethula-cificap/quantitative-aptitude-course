@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Combinations — Cheat Sheet</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-8 px-4 shadow-lg">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-xs uppercase tracking-widest text-blue-100">Module 13: Permutations &amp; Combinations</div>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">Combinations</h1>
+    <p class="mt-3 text-blue-100 max-w-3xl">Combinations count selections regardless of order.</p>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🎯 Learning Objectives</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Select items under constraints</span></li><li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Use identities to simplify</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📘 Key Concepts</h2>
+    <div class="grid md:grid-cols-2 gap-4"><div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">nCr</h3><p class="text-gray-700 leading-relaxed">n!/(r!(n−r)!)</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Complementary</h3><p class="text-gray-700 leading-relaxed">At least = total − none</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Group split</h3><p class="text-gray-700 leading-relaxed">Divide n into groups</p></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🧮 Important Formulas</h2>
+    <div class="grid md:grid-cols-2 gap-3"><div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Combinations</div><div class="font-mono text-lg text-gray-800 mt-1">nCr</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Sum</div><div class="font-mono text-lg text-gray-800 mt-1">ΣnCr = 2^n</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Pascal</div><div class="font-mono text-lg text-gray-800 mt-1">nCr = (n−1)C(r−1)+(n−1)Cr</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚡ Shortcut Techniques</h2>
+    <ul class="space-y-2">
+      <li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Use complementary for &#x27;at least&#x27; problems</li><li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Split into cases when constraints apply</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📝 Solved Examples</h2>
+    <div class="space-y-3"><div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 1</div><div class="text-gray-800 mb-2">Committee of 3 from 10?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 120.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 2</div><div class="text-gray-800 mb-2">Choose team of 5 with at least 2 women from 4M,4W?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> Cases (2W3M)+(3W2M)+(4W1M)=6·4+4·6+1·4=52.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 3</div><div class="text-gray-800 mb-2">Handshakes among 10?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 10C2=45.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 4</div><div class="text-gray-800 mb-2">Divide 12 into 3 groups of 4 each?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 12!/(4!³·3!).</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚠️ Common Mistakes</h2>
+    <ul class="space-y-2">
+      <li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Order confusion</li><li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Missing at-least case</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌍 Real World Applications</h2>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 text-teal-900">Team selection, feature toggles, sampling</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">💼 Placement / Interview Questions</h2>
+    <div class="space-y-3"><div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q1. At-least strategy?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Complementary or case split.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q2. Diagonal count in n-gon?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> nC2 − n.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q3. Handshake formula?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> nC2.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q4. Combinations sum?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 2^n.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q5. Choose 0 items?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 1 (empty).</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌟 Quick Summary</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Order-free</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Use identities</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Cases for constraints</li>
+    </ul>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl p-6 shadow-lg">
+    <h2 class="text-2xl font-bold mb-3">💡 Placement Tips</h2>
+    <ul class="space-y-2 text-purple-50">
+      <li>• Read the question twice before starting — many MCQs hide the trick in phrasing.</li>
+      <li>• Track units, bases, and sign conventions carefully.</li>
+      <li>• Prefer shortcut methods during timed rounds; verify with a second approach if time allows.</li>
+      <li>• Practice at least 20 MCQs per topic before your placement drives.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="bg-gray-900 text-gray-300 text-center py-4 mt-10">
+  <p class="text-sm">BeRabbit • Quantitative Aptitude • Combinations</p>
+</footer>
+</body>
+</html>

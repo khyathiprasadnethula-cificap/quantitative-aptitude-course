@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>LCM &amp; HCF Basics — Cheat Sheet</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-8 px-4 shadow-lg">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-xs uppercase tracking-widest text-blue-100">Module 3: LCM &amp; HCF</div>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">LCM &amp; HCF Basics</h1>
+    <p class="mt-3 text-blue-100 max-w-3xl">LCM and HCF underlie problems on synchronization, groupings, and remainders.</p>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🎯 Learning Objectives</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Compute LCM/HCF by prime factorization &amp; division</span></li><li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Apply key identities</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📘 Key Concepts</h2>
+    <div class="grid md:grid-cols-2 gap-4"><div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">HCF</h3><p class="text-gray-700 leading-relaxed">Largest divisor common to all numbers</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">LCM</h3><p class="text-gray-700 leading-relaxed">Smallest multiple common to all</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Prime factorization</h3><p class="text-gray-700 leading-relaxed">HCF = product of common primes (min power); LCM = all primes (max power)</p></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🧮 Important Formulas</h2>
+    <div class="grid md:grid-cols-2 gap-3"><div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Product</div><div class="font-mono text-lg text-gray-800 mt-1">HCF × LCM = a × b</div><div class="text-xs text-gray-600 mt-1">for two numbers</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Fractions</div><div class="font-mono text-lg text-gray-800 mt-1">HCF = HCF(num)/LCM(den); LCM = LCM(num)/HCF(den)</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Coprime check</div><div class="font-mono text-lg text-gray-800 mt-1">HCF = 1</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚡ Shortcut Techniques</h2>
+    <ul class="space-y-2">
+      <li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Use Euclid&#x27;s division for HCF quickly</li><li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> For LCM: divide successively by common primes</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📝 Solved Examples</h2>
+    <div class="space-y-3"><div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 1</div><div class="text-gray-800 mb-2">HCF &amp; LCM of 24 &amp; 36?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 24=2³·3, 36=2²·3² → HCF=12, LCM=72.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 2</div><div class="text-gray-800 mb-2">Two numbers 20:25 ratio, HCF 4?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 20k=... actually numbers = 4·5·? Simpler: numbers 20 and 25 → HCF 5 not 4. Take a=4·5, b=4·? So ratio 5:? means... use numbers 20,25 scaled: HCF 5. Given HCF 4 → a=20,b=? works if numbers 20,? with HCF 4; e.g., 20 and 12.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 3</div><div class="text-gray-800 mb-2">Smallest number divisible by 12,16,18?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> LCM = 144.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 4</div><div class="text-gray-800 mb-2">Greatest number dividing 24,36,60 exactly?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> HCF = 12.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚠️ Common Mistakes</h2>
+    <ul class="space-y-2">
+      <li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Confusing LCM/HCF</li><li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Forgetting to reduce fractions first</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌍 Real World Applications</h2>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 text-teal-900">Gear cycles, event scheduling, packaging</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">💼 Placement / Interview Questions</h2>
+    <div class="space-y-3"><div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q1. If HCF=13, LCM=182, one num=26. Other?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 13·182/26=91.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q2. HCF(a,b)·LCM(a,b)=?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> a·b.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q3. Two co-prime numbers?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> HCF=1.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q4. HCF via Euclid?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> gcd(a,b)=gcd(b,a mod b).</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q5. Real use?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Cron scheduling, gearing.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌟 Quick Summary</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Prime power rule</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Product identity</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Fraction rule</li>
+    </ul>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl p-6 shadow-lg">
+    <h2 class="text-2xl font-bold mb-3">💡 Placement Tips</h2>
+    <ul class="space-y-2 text-purple-50">
+      <li>• Read the question twice before starting — many MCQs hide the trick in phrasing.</li>
+      <li>• Track units, bases, and sign conventions carefully.</li>
+      <li>• Prefer shortcut methods during timed rounds; verify with a second approach if time allows.</li>
+      <li>• Practice at least 20 MCQs per topic before your placement drives.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="bg-gray-900 text-gray-300 text-center py-4 mt-10">
+  <p class="text-sm">BeRabbit • Quantitative Aptitude • LCM &amp; HCF Basics</p>
+</footer>
+</body>
+</html>

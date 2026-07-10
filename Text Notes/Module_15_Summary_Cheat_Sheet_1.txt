@@ -1,0 +1,182 @@
+Summary Cheat Sheet 1
+============================================================
+
+
+### Numbers
+Formulas:
+  • Sum of first n naturals: n(n+1)/2
+  • Sum of squares: n(n+1)(2n+1)/6
+  • Sum of cubes: [n(n+1)/2]²
+  • Sum of first n odd numbers: n²
+  • Sum of first n even numbers: n(n+1)
+  • Number of factors: (a+1)(b+1)(c+1)…
+  • Sum of factors: ((p^(a+1)-1)/(p-1))·…
+  • Product of factors: N^(d/2)
+Shortcuts:
+  ✓ Divisible by 3: sum of digits divisible by 3
+  ✓ Divisible by 4: last two digits divisible by 4
+  ✓ Divisible by 8: last three digits divisible by 8
+  ✓ Divisible by 9: sum of digits divisible by 9
+  ✓ Divisible by 11: (sum of digits at odd places) − (sum at even places) divisible by 11
+  ✓ Divisible by 7: double last digit, subtract from remaining number; repeat
+Interview Focus:
+  Q: Why is 1 not a prime number?
+  A: Because primes must have exactly two distinct positive divisors.
+  Q: Find the unit digit of 7^105.
+  A: Cycle of 7: 7,9,3,1 (length 4). 105 mod 4 = 1 → 7.
+
+### Power Cycles
+Formulas:
+  • General: unit(a^n) = unit(last_digit(a)^(n mod k))
+  • Cycle length: 1 for {0,1,5,6}, 2 for {4,9}, 4 for {2,3,7,8}
+Shortcuts:
+  ✓ Any power of 5 ends in 5; any power of 6 ends in 6
+  ✓ For 4^n: even n → 6, odd n → 4
+  ✓ For 9^n: even n → 1, odd n → 9
+Interview Focus:
+  Q: Unit digit of 17^256 × 19^128?
+  A: 17→7, 256 mod 4=0 →1. 19→9, 128 even →1. Product =1.
+  Q: Unit digit of 2^100?
+  A: 100 mod 4=0 → 6.
+
+### Remainder Cycles
+Formulas:
+  • Euler totient: φ(p^k) = p^k − p^(k−1)
+  • Chinese Remainder: Combine remainders with coprime moduli
+  • Negative remainder trick: a ≡ (a−n) (mod n)
+Shortcuts:
+  ✓ Replace base with (base mod n) first
+  ✓ Look for base ≡ ±1 (mod n) to collapse powers
+  ✓ For (n−1)^k mod n → 1 if k even, n−1 if k odd
+Interview Focus:
+  Q: Remainder of 2^32 by 7?
+  A: 2^3≡1; 32 mod 3=2 →4.
+  Q: Remainder of 3^100 by 5?
+  A: 3^4≡1 →1.
+
+### LCM & HCF Basics
+Formulas:
+  • Product: HCF × LCM = a × b
+  • Fractions: HCF = HCF(num)/LCM(den); LCM = LCM(num)/HCF(den)
+  • Coprime check: HCF = 1
+Shortcuts:
+  ✓ Use Euclid's division for HCF quickly
+  ✓ For LCM: divide successively by common primes
+Interview Focus:
+  Q: If HCF=13, LCM=182, one num=26. Other?
+  A: 13·182/26=91.
+  Q: HCF(a,b)·LCM(a,b)=?
+  A: a·b.
+
+### Multiples
+Formulas:
+  • Count multiples ≤ N: ⌊N/n⌋
+  • Common multiples ≤ N: ⌊N/LCM(a,b)⌋
+Shortcuts:
+  ✓ Use inclusion-exclusion for two divisors
+Interview Focus:
+  Q: Multiples of 6 between 50 and 200?
+  A: 33−8=25.
+  Q: Why LCM for common multiples?
+  A: Smallest common; higher ones are its multiples.
+
+### Factors
+Formulas:
+  • # factors: (a+1)(b+1)(c+1)
+  • Sum of factors: (p^(a+1)−1)/(p−1)·…
+  • Product of factors: N^(d/2)
+Shortcuts:
+  ✓ Even factors = total − odd factors; odd factors count uses non-2 primes only
+  ✓ # ways to write N as product of two = ⌈d/2⌉
+Interview Focus:
+  Q: Why perfect squares have odd factor count?
+  A: Middle divisor √N is unpaired.
+  Q: Factors of 100?
+  A: 9.
+
+### Basics
+Formulas:
+  • % change: (New−Old)/Old × 100
+  • Successive %: Net = a+b+ab/100
+  • Reverse %: Original = Final/(1+r/100)
+Shortcuts:
+  ✓ 10% = /10; 5% = half of 10%; 1% = /100
+  ✓ Increase by x% then decrease by x% → net loss of x²/100 %
+  ✓ Common fraction ↔ % pairs: 1/8=12.5, 1/6≈16.67, 1/3≈33.33, 3/8=37.5
+Interview Focus:
+  Q: If cost drops 20%, by what % must sales rise to keep revenue?
+  A: 25%.
+  Q: Successive discounts 10% and 20%?
+  A: 28%.
+
+### Percentages Advanced
+Formulas:
+  • Net %: (∏(1+ri/100)−1)·100
+  • Population: P_n = P_0·(1+r/100)^n
+  • Consumption adjustment: %↓consumption = r/(100+r)·100
+Shortcuts:
+  ✓ Convert % to multiplier and multiply
+  ✓ Use fractional equivalents for speed
+Interview Focus:
+  Q: Price ↑ 30%, consumption should ↓?
+  A: 30/130 ≈ 23.08%.
+  Q: Two successive 10% hikes?
+  A: 21%.
+
+### Profit & Loss
+Formulas:
+  • Profit%: (SP−CP)/CP·100
+  • Loss%: (CP−SP)/CP·100
+  • SP: CP·(1±r/100)
+  • CP: SP/(1±r/100)
+Shortcuts:
+  ✓ Selling two items at same SP, one at r% profit and one at r% loss → always loss = r²/100 %
+  ✓ Gain% = (goods left/goods sold)·100 for false-weight problems
+Interview Focus:
+  Q: Same SP dual sale loss?
+  A: r²/100 %.
+  Q: If gain=CP, SP=?
+  A: 2·CP.
+
+### Discount
+Formulas:
+  • SP after discount: MP(1−d/100)
+  • Net discount: Similar to successive % formula
+  • Two discounts: d1+d2 − d1·d2/100
+Shortcuts:
+  ✓ Use multiplier method to combine any number of discounts
+Interview Focus:
+  Q: Two successive 10% discounts?
+  A: 19%.
+  Q: MP is 40% above CP; discount 20%. Profit?
+  A: 1.4·0.8−1=12%.
+
+### Simple Interest
+Formulas:
+  • SI: P·R·T/100
+  • Rate: SI·100/(P·T)
+  • Time: SI·100/(P·R)
+Shortcuts:
+  ✓ If sum doubles in n yrs at SI, R = 100/n
+  ✓ Two rates over two periods: split and add
+Interview Focus:
+  Q: SI vs CI difference for 2 yrs?
+  A: P·R²/10000.
+  Q: Sum triples in 12 yrs SI?
+  A: R=200/12≈16.67%.
+
+### Compound Interest
+Formulas:
+  • Amount: A = P(1+R/100)^T
+  • Half-yearly: P(1+R/200)^(2T)
+  • Quarterly: P(1+R/400)^(4T)
+  • Difference CI−SI (2 yrs): P(R/100)²
+  • Difference (3 yrs): P·R²(300+R)/10^6
+Shortcuts:
+  ✓ For 2 yrs, CI = SI + P(R/100)²
+  ✓ Rule of 72: doubling time ≈ 72/R
+Interview Focus:
+  Q: Rule of 72?
+  A: Yrs to double ≈ 72/R.
+  Q: Why CI > SI?
+  A: Interest on interest.

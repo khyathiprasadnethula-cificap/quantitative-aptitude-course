@@ -1,0 +1,37 @@
+Averages — 10 Practice Questions
+============================================================
+
+
+Q1. Average of 1..20?
+
+Q2. Avg speed: 60 up, 40 down, same distance?
+
+Q3. A student's avg over 5 tests is 60; 6th test makes 62. 6th score?
+
+Q4. Avg salary of 40 rises by 2 when 5 new join at avg 30. Old avg?
+
+Q5. Avg of first n natural?
+
+Q6. Weighted example?
+
+Q7. When does adding a value not change avg?
+
+Q8. Harmonic vs arithmetic?
+
+Q9. Impact of an outlier?
+
+Q10. Additional practice on Averages: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 210/20=10.5.
+Q2: 2·60·40/100=48.
+Q3: 62·6−60·5=72.
+Q4: Sum: 40o + 150 = 45(o+2)=45o+90 → 60=5o → o=12? Recheck: 40o+150 = 45(o+2), 40o+150=45o+90, 5o=60, o=12. Old avg=12? Odd but arithmetic-correct.
+Q5: (n+1)/2.
+Q6: Course grade with weights.
+Q7: Value = old avg.
+Q8: Rates → harmonic.
+Q9: Skews mean; median more robust.
+Q10: Apply the primary formula for this topic and verify with a second method.

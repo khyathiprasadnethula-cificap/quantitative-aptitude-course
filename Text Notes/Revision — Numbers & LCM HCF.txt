@@ -1,0 +1,94 @@
+Revision — Numbers & LCM HCF
+============================================================
+
+
+## Numbers
+----------------------------------------
+Key Formulas:
+  • Sum of first n naturals: n(n+1)/2
+  • Sum of squares: n(n+1)(2n+1)/6
+  • Sum of cubes: [n(n+1)/2]²
+  • Sum of first n odd numbers: n²
+  • Sum of first n even numbers: n(n+1)
+  • Number of factors: (a+1)(b+1)(c+1)…
+  • Sum of factors: ((p^(a+1)-1)/(p-1))·…
+  • Product of factors: N^(d/2)
+Shortcut Tricks:
+  ✓ Divisible by 3: sum of digits divisible by 3
+  ✓ Divisible by 4: last two digits divisible by 4
+  ✓ Divisible by 8: last three digits divisible by 8
+  ✓ Divisible by 9: sum of digits divisible by 9
+  ✓ Divisible by 11: (sum of digits at odd places) − (sum at even places) divisible by 11
+  ✓ Divisible by 7: double last digit, subtract from remaining number; repeat
+One-liner Summary:
+  ★ Know classifications and divisibility cold
+  ★ Memorize factor-count and factor-sum formulas
+  ★ Use unit-digit cycles for large powers
+
+## Power Cycles
+----------------------------------------
+Key Formulas:
+  • General: unit(a^n) = unit(last_digit(a)^(n mod k))
+  • Cycle length: 1 for {0,1,5,6}, 2 for {4,9}, 4 for {2,3,7,8}
+Shortcut Tricks:
+  ✓ Any power of 5 ends in 5; any power of 6 ends in 6
+  ✓ For 4^n: even n → 6, odd n → 4
+  ✓ For 9^n: even n → 1, odd n → 9
+One-liner Summary:
+  ★ Memorize the 4-length cycles
+  ★ Use n mod k, treat 0 remainder as last term
+
+## Remainder Cycles
+----------------------------------------
+Key Formulas:
+  • Euler totient: φ(p^k) = p^k − p^(k−1)
+  • Chinese Remainder: Combine remainders with coprime moduli
+  • Negative remainder trick: a ≡ (a−n) (mod n)
+Shortcut Tricks:
+  ✓ Replace base with (base mod n) first
+  ✓ Look for base ≡ ±1 (mod n) to collapse powers
+  ✓ For (n−1)^k mod n → 1 if k even, n−1 if k odd
+One-liner Summary:
+  ★ Reduce base mod n first
+  ★ Use ±1 tricks and Fermat/Euler
+  ★ Find remainder cycle when unsure
+
+## LCM & HCF Basics
+----------------------------------------
+Key Formulas:
+  • Product: HCF × LCM = a × b
+  • Fractions: HCF = HCF(num)/LCM(den); LCM = LCM(num)/HCF(den)
+  • Coprime check: HCF = 1
+Shortcut Tricks:
+  ✓ Use Euclid's division for HCF quickly
+  ✓ For LCM: divide successively by common primes
+One-liner Summary:
+  ★ Prime power rule
+  ★ Product identity
+  ★ Fraction rule
+
+## Multiples
+----------------------------------------
+Key Formulas:
+  • Count multiples ≤ N: ⌊N/n⌋
+  • Common multiples ≤ N: ⌊N/LCM(a,b)⌋
+Shortcut Tricks:
+  ✓ Use inclusion-exclusion for two divisors
+One-liner Summary:
+  ★ Count with floor
+  ★ LCM for common
+  ★ Inclusion-exclusion
+
+## Factors
+----------------------------------------
+Key Formulas:
+  • # factors: (a+1)(b+1)(c+1)
+  • Sum of factors: (p^(a+1)−1)/(p−1)·…
+  • Product of factors: N^(d/2)
+Shortcut Tricks:
+  ✓ Even factors = total − odd factors; odd factors count uses non-2 primes only
+  ✓ # ways to write N as product of two = ⌈d/2⌉
+One-liner Summary:
+  ★ Prime factorization is king
+  ★ Use exponent rules
+  ★ Perfect squares → odd count

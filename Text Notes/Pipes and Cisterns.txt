@@ -1,0 +1,90 @@
+Pipes and Cisterns — STUDY NOTES
+============================================================
+Module: Module 2: Time and Work
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Model inlets/outlets as +/− rates
+  • Solve combined fill/empty problems
+
+INTRODUCTION
+------------------------------
+Pipes & Cisterns is Time-and-Work with sign: inlets are positive, outlets negative.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Inlet
+  Pipe fills tank in x hrs → +1/x per hr
+
+▶ Outlet
+  Pipe empties in y hrs → −1/y per hr
+
+▶ Net rate
+  Sum inlets − sum outlets
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Combined fill: 1/(1/a + 1/b)
+  • Fill with leak: 1/(1/a − 1/b)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Use LCM of pipe times as tank capacity
+  ✓ If net rate is negative, tank won't fill
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: A fills in 6h, B in 8h. Together?
+Solution: LCM 24; A=4, B=3 → 7/hr → 24/7 hrs.
+
+Example 2: A fills in 5h, leak empties full tank in 30h. Time to fill?
+Solution: 1/5−1/30 = 5/30 → 6 hrs.
+
+Example 3: Two pipes fill in 12 and 15 min; both open, first closes after 3 min. Total?
+Solution: Combined rate 1/12+1/15=9/60; 3 min → 27/60; remaining 33/60 with 1/15 → 33/60 ÷ 1/15 = 8.25 min. Total 11.25 min.
+
+Example 4: Outlet empties in 10h; inlet added, tank empties in 15h. Inlet time?
+Solution: 1/10−1/x=1/15 → x=30h.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Forgetting outlet is negative
+  ✗ Adding times
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Water tank management, reservoir modelling, fluid systems
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Tank 100L, in 10L/min out 4L/min. Time?
+A1. 100/6 ≈ 16.67 min.
+
+Q2. Why LCM works here too?
+A2. Same rate arithmetic.
+
+Q3. What if net = 0?
+A3. Tank never fills.
+
+Q4. How model 3 pipes?
+A4. Sum signed rates.
+
+Q5. Practical use?
+A5. Sewage/water systems.
+
+QUICK SUMMARY
+------------------------------
+  ★ Rates add with sign
+  ★ Same tricks as Time & Work
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

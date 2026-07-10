@@ -1,0 +1,89 @@
+Effective Speed — STUDY NOTES
+============================================================
+Module: Module 12: Time, Speed & Distance
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute upstream/downstream and wind-affected speeds
+  • Solve boat & stream problems
+
+INTRODUCTION
+------------------------------
+Boat, wind, escalator problems all use the idea of effective speed = own speed ± medium speed.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Downstream
+  boat + stream
+
+▶ Upstream
+  boat − stream
+
+▶ Escalator
+  walker ± escalator
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Boat speed: (down+up)/2
+  • Stream speed: (down−up)/2
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Set up two equations; solve for boat & stream simultaneously
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Down 20, Up 12. Boat & Stream?
+Solution: B=16, S=4.
+
+Example 2: Boat 10, stream 2. Time for 24 km down?
+Solution: 24/12=2 hrs.
+
+Example 3: Boat covers 30 down and 18 up in same 3 hrs. Speeds?
+Solution: Down 10, up 6 → B=8, S=2.
+
+Example 4: Escalator moves 2 steps/s; man 3 steps/s up 60 step escalator. Time?
+Solution: 60/5=12s.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Confusing up/down
+  ✗ Adding when should subtract
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Kayaking, aircraft with wind, factory conveyors
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Why avg of down+up gives boat?
+A1. Cancels stream.
+
+Q2. Difference gives?
+A2. 2× stream.
+
+Q3. Wind & plane example?
+A3. Same formulas.
+
+Q4. If stream>boat?
+A4. Boat drifts backward.
+
+Q5. Practical scenario?
+A5. Rowing tests.
+
+QUICK SUMMARY
+------------------------------
+  ★ Effective speed = own ± medium
+  ★ Use two equations
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

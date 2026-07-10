@@ -1,0 +1,40 @@
+Revision — Ratios Proportions Mixtures Alligations
+============================================================
+
+
+## Ratios
+----------------------------------------
+Key Formulas:
+  • k-method: a:b:c ⇒ ak, bk, ck
+  • Combined ratio: LCM of second terms in bridge
+Shortcut Tricks:
+  ✓ To combine A:B and B:C, scale so B matches
+One-liner Summary:
+  ★ k-method
+  ★ Bridge on common term
+  ★ Compound=product
+
+## Proportions
+----------------------------------------
+Key Formulas:
+  • Mean proportional: √(a·b)
+  • Third proportional: b²/a
+  • Fourth proportional: bc/a
+Shortcut Tricks:
+  ✓ If a:b::c:d, then ad=bc
+One-liner Summary:
+  ★ Direct = kb, inverse = k/b
+  ★ Cross-multiply
+  ★ Know mean/third/fourth
+
+## Mixtures & Alligations
+----------------------------------------
+Key Formulas:
+  • Alligation: Cheap:Dear = (Dear−Mean):(Mean−Cheap)
+  • Replacement: Pure_left = V·(1−k/V)^n
+Shortcut Tricks:
+  ✓ Draw the alligation cross: mean in middle, take diagonal differences
+One-liner Summary:
+  ★ Alligation cross
+  ★ Replacement formula
+  ★ Inverse ratio

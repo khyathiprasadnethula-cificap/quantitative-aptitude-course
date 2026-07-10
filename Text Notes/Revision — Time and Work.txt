@@ -1,0 +1,41 @@
+Revision — Time and Work
+============================================================
+
+
+## Time and Work
+----------------------------------------
+Key Formulas:
+  • Combined time: AB/(A+B)
+  • Efficiency×Time: constant work
+  • M1D1H1/W1 = M2D2H2/W2: Chain rule
+Shortcut Tricks:
+  ✓ Assume total work = LCM of individual times
+  ✓ If A:B efficiency = m:n and together take t days, A alone = t(m+n)/m
+One-liner Summary:
+  ★ Work = rate × time
+  ★ Use LCM trick
+  ★ Wages ∝ work share
+
+## Pipes and Cisterns
+----------------------------------------
+Key Formulas:
+  • Combined fill: 1/(1/a + 1/b)
+  • Fill with leak: 1/(1/a − 1/b)
+Shortcut Tricks:
+  ✓ Use LCM of pipe times as tank capacity
+  ✓ If net rate is negative, tank won't fill
+One-liner Summary:
+  ★ Rates add with sign
+  ★ Same tricks as Time & Work
+
+## Man-Chain Rule and Wages
+----------------------------------------
+Key Formulas:
+  • Chain: M1·D1·H1/W1 = M2·D2·H2/W2
+  • Wage share: Wage_i = Total × (rate_i × time_i)/Σ(rate·time)
+Shortcut Tricks:
+  ✓ Set up ratio, cancel common terms
+  ✓ Keep units consistent (hrs/day)
+One-liner Summary:
+  ★ Product of factors ∝ work
+  ★ Wages by work, not time

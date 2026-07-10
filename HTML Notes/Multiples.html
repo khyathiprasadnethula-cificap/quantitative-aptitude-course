@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Multiples — Cheat Sheet</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-8 px-4 shadow-lg">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-xs uppercase tracking-widest text-blue-100">Module 3: LCM &amp; HCF</div>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">Multiples</h1>
+    <p class="mt-3 text-blue-100 max-w-3xl">Multiples appear in many puzzle formats — from bell-ring intervals to divisor counting.</p>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🎯 Learning Objectives</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Count multiples in a range</span></li><li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Find common multiples</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📘 Key Concepts</h2>
+    <div class="grid md:grid-cols-2 gap-4"><div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Definition</h3><p class="text-gray-700 leading-relaxed">Multiples of n: n·1, n·2, n·3…</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Count in range</h3><p class="text-gray-700 leading-relaxed">⌊b/n⌋ − ⌊(a−1)/n⌋</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Common multiples</h3><p class="text-gray-700 leading-relaxed">Multiples of LCM(a,b)</p></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🧮 Important Formulas</h2>
+    <div class="grid md:grid-cols-2 gap-3"><div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Count multiples ≤ N</div><div class="font-mono text-lg text-gray-800 mt-1">⌊N/n⌋</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Common multiples ≤ N</div><div class="font-mono text-lg text-gray-800 mt-1">⌊N/LCM(a,b)⌋</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚡ Shortcut Techniques</h2>
+    <ul class="space-y-2">
+      <li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Use inclusion-exclusion for two divisors</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📝 Solved Examples</h2>
+    <div class="space-y-3"><div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 1</div><div class="text-gray-800 mb-2">Multiples of 7 between 1 and 100?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> ⌊100/7⌋=14.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 2</div><div class="text-gray-800 mb-2">Common multiples of 4 and 6 ≤ 200?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> LCM=12; ⌊200/12⌋=16.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 3</div><div class="text-gray-800 mb-2">Numbers ≤ 300 divisible by 5 or 7?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 60+42−8 = 94.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 4</div><div class="text-gray-800 mb-2">First 3-digit multiple of 17?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> ⌈100/17⌉=6 → 102.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚠️ Common Mistakes</h2>
+    <ul class="space-y-2">
+      <li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Off-by-one when ends inclusive</li><li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Double counting</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌍 Real World Applications</h2>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 text-teal-900">Scheduling, warehouse binning, phone-alarm intervals</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">💼 Placement / Interview Questions</h2>
+    <div class="space-y-3"><div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q1. Multiples of 6 between 50 and 200?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 33−8=25.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q2. Why LCM for common multiples?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Smallest common; higher ones are its multiples.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q3. Inclusion-exclusion formula?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> |A|+|B|−|A∩B|.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q4. Multiples vs factors?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> One counts up, other down.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q5. Odd multiples of 7 ≤ 100?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 7,21,35,49,63,77,91 → 7.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌟 Quick Summary</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Count with floor</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ LCM for common</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Inclusion-exclusion</li>
+    </ul>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl p-6 shadow-lg">
+    <h2 class="text-2xl font-bold mb-3">💡 Placement Tips</h2>
+    <ul class="space-y-2 text-purple-50">
+      <li>• Read the question twice before starting — many MCQs hide the trick in phrasing.</li>
+      <li>• Track units, bases, and sign conventions carefully.</li>
+      <li>• Prefer shortcut methods during timed rounds; verify with a second approach if time allows.</li>
+      <li>• Practice at least 20 MCQs per topic before your placement drives.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="bg-gray-900 text-gray-300 text-center py-4 mt-10">
+  <p class="text-sm">BeRabbit • Quantitative Aptitude • Multiples</p>
+</footer>
+</body>
+</html>

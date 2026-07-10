@@ -1,0 +1,89 @@
+Power Cycles — STUDY NOTES
+============================================================
+Module: Module 1: Number Systems
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Determine unit digit of any large power
+  • Identify cyclicity length for digits 0–9
+  • Apply cyclicity to placement problems
+
+INTRODUCTION
+------------------------------
+The unit digit of a^n repeats in a fixed cycle. Knowing the cycle length lets you find last digits of huge numbers in seconds.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Cyclicity Table
+  0→1, 1→1, 5→1, 6→1 (cycle 1). 4→(4,6) and 9→(9,1) cycle 2. 2→(2,4,8,6), 3→(3,9,7,1), 7→(7,9,3,1), 8→(8,4,2,6) cycle 4.
+
+▶ Method
+  Take last digit of base. Find n mod cycle. If remainder 0, take last term of cycle; else the remainder-th term.
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • General: unit(a^n) = unit(last_digit(a)^(n mod k))  (k = cycle length)
+  • Cycle length: 1 for {0,1,5,6}, 2 for {4,9}, 4 for {2,3,7,8}
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Any power of 5 ends in 5; any power of 6 ends in 6
+  ✓ For 4^n: even n → 6, odd n → 4
+  ✓ For 9^n: even n → 1, odd n → 9
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Unit digit of 2^123?
+Solution: 123 mod 4 = 3 → 3rd term in (2,4,8,6) = 8.
+
+Example 2: Unit digit of 7^84?
+Solution: 84 mod 4 = 0 → last term = 1.
+
+Example 3: Unit digit of 4^57?
+Solution: Odd → 4.
+
+Example 4: Unit digit of 13^156?
+Solution: Base ends in 3; 156 mod 4 = 0 → 1.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Using n instead of n mod k
+  ✗ Forgetting cycle length differs by digit
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Checksums, hashing, modular exponentiation in cryptography
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Unit digit of 17^256 × 19^128?
+A1. 17→7, 256 mod 4=0 →1. 19→9, 128 even →1. Product =1.
+
+Q2. Unit digit of 2^100?
+A2. 100 mod 4=0 → 6.
+
+Q3. Unit digit of (123)^45?
+A3. 3^45, 45 mod 4=1 →3.
+
+Q4. Explain cyclicity of 8.
+A4. 8,4,2,6 length 4.
+
+Q5. How many distinct unit digits exist?
+A5. 10.
+
+QUICK SUMMARY
+------------------------------
+  ★ Memorize the 4-length cycles
+  ★ Use n mod k, treat 0 remainder as last term
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

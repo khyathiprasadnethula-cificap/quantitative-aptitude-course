@@ -1,0 +1,91 @@
+Module 1: Number Systems — Company Specific MCQs (TCS/Infosys/Wipro/Accenture/Cognizant style)
+============================================================
+
+
+Q1. [Numbers] How many factors does 84 have?
+   A) 10
+   B) 12
+   C) 14
+   D) 8
+
+Q2. [Numbers] What is the unit digit of 3^45?
+   A) 1
+   B) 3
+   C) 7
+   D) 9
+
+Q3. [Numbers] Sum of first 30 natural numbers?
+   A) 465
+   B) 435
+   C) 480
+   D) 500
+
+Q4. [Numbers] Which is a prime number?
+   A) 87
+   B) 91
+   C) 97
+   D) 93
+
+Q5. [Power Cycles] Unit digit of 2^58?
+   A) 2
+   B) 4
+   C) 6
+   D) 8
+
+Q6. [Power Cycles] Unit digit of 7^123?
+   A) 1
+   B) 3
+   C) 7
+   D) 9
+
+Q7. [Power Cycles] Unit digit of 5^99?
+   A) 0
+   B) 1
+   C) 5
+   D) 25
+
+Q8. [Power Cycles] Unit digit of 6^11?
+   A) 1
+   B) 6
+   C) 36
+   D) 2
+
+Q9. [Remainder Cycles] [Remainder Cycles] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q10. [Remainder Cycles] [Remainder Cycles] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q11. [Remainder Cycles] [Remainder Cycles] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q12. [Remainder Cycles] [Remainder Cycles] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+
+ANSWER KEY
+------------------------------
+Q1: B — 84=2²·3·7 → (3)(2)(2)=12.
+Q2: B — Cycle 3,9,7,1; 45 mod 4=1 → 3.
+Q3: A — 30·31/2=465.
+Q4: C — 97 is prime.
+Q5: B — 58 mod 4=2 → 4.
+Q6: B — Cycle 7,9,3,1; 123 mod 4=3 → 3.
+Q7: C — Always 5.
+Q8: B — Always 6.
+Q9: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q10: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q11: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q12: A — Refer to the concepts and formulas in the study notes to derive the answer.

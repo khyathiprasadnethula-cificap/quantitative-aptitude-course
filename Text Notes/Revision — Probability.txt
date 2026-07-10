@@ -1,0 +1,28 @@
+Revision — Probability
+============================================================
+
+
+## Coins & Dice
+----------------------------------------
+Key Formulas:
+  • Basic: P=favourable/total
+  • Independent events: P(A∩B)=P(A)·P(B)
+Shortcut Tricks:
+  ✓ Use complement when 'at least' is asked
+  ✓ Sum of dice: symmetric around 7
+One-liner Summary:
+  ★ Count outcomes
+  ★ Use complement
+  ★ Independence: multiply
+
+## Cards & Miscellaneous
+----------------------------------------
+Key Formulas:
+  • Drawing k from n: nCk
+  • Union: P(A∪B)=P(A)+P(B)−P(A∩B)
+Shortcut Tricks:
+  ✓ Count cards in category: 13 per suit, 4 per rank, 12 face cards
+One-liner Summary:
+  ★ Deck structure
+  ★ Union formula
+  ★ Bayes for reversed conditionals

@@ -1,0 +1,37 @@
+Races — 10 Practice Questions
+============================================================
+
+
+Q1. A beats B by 20 m in 100 m race. Speed ratio?
+
+Q2. A gives B 10 s start in 100 m; A finishes 20 s before B. B time?
+
+Q3. A gives B 20 m start, still beats by 5 m in 200 m. Speed ratio?
+
+Q4. A:B speeds 3:2, race 300 m. Beats by?
+
+Q5. Head start units?
+
+Q6. Ratio use?
+
+Q7. Beat by 10 s meaning?
+
+Q8. Dead heat?
+
+Q9. Handicap benefit?
+
+Q10. Additional practice on Races: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 100:80=5:4.
+Q2: Let B=t → A=t−20 (starts 10 late) so A=t−20−? Setup: B runs 100 in t, A runs 100 in (t−20+10)=t−10 (since A started 10s after B and finished 20s before). Ratio 100:100 same distance but times differ; not enough here.
+Q3: 200:(200−20−5)=200:175=8:7.
+Q4: B does 300·2/3=200 → beats by 100 m.
+Q5: Distance or time.
+Q6: Compare speeds via distances at equal time.
+Q7: Loser finishes 10 s later.
+Q8: Same finish time.
+Q9: Levels different abilities.
+Q10: Apply the primary formula for this topic and verify with a second method.

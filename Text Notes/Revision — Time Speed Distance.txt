@@ -1,0 +1,63 @@
+Revision — Time Speed Distance
+============================================================
+
+
+## Basics & Average Speed
+----------------------------------------
+Key Formulas:
+  • Distance: S·T
+  • Avg speed (equal d): 2xy/(x+y)
+  • Conversion: 1 m/s = 3.6 km/h
+Shortcut Tricks:
+  ✓ Cross-multiply speed and time when distance constant
+  ✓ 5/18 for km→m conversion
+One-liner Summary:
+  ★ D=S·T
+  ★ Use harmonic mean
+  ★ Watch units
+
+## Relative Speed
+----------------------------------------
+Key Formulas:
+  • Time to meet (opposite): d/(s1+s2)
+  • Time to overtake (same): d/(s1−s2)
+Shortcut Tricks:
+  ✓ Convert to same units first
+One-liner Summary:
+  ★ Opposite: sum, Same: diff
+  ★ Convert units first
+
+## Effective Speed
+----------------------------------------
+Key Formulas:
+  • Boat speed: (down+up)/2
+  • Stream speed: (down−up)/2
+Shortcut Tricks:
+  ✓ Set up two equations; solve for boat & stream simultaneously
+One-liner Summary:
+  ★ Effective speed = own ± medium
+  ★ Use two equations
+
+## Problems on Trains
+----------------------------------------
+Key Formulas:
+  • Distance to cross: train_length + object_length
+  • Same-direction cross: (L1+L2)/(s1−s2)
+Shortcut Tricks:
+  ✓ Use m/s directly by converting km/h × 5/18
+One-liner Summary:
+  ★ Add lengths
+  ★ Convert units
+  ★ Use relative speed
+
+## Races
+----------------------------------------
+Key Formulas:
+  • Ratio: s_A/s_B = d_A/d_B
+  • Head start: d_B_effective = d_race − start
+Shortcut Tricks:
+  ✓ Convert everything to same unit, then set up ratios
+One-liner Summary:
+  ★ Ratios & offsets
+  ★ Same unit basis
+  ★ Careful with wording

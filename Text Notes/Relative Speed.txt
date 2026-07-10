@@ -1,0 +1,86 @@
+Relative Speed — STUDY NOTES
+============================================================
+Module: Module 12: Time, Speed & Distance
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute relative speed in same/opposite directions
+  • Solve chasing problems
+
+INTRODUCTION
+------------------------------
+Relative speed reframes motion from one object's viewpoint. It slashes time-to-meet/overtake problems.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Same direction
+  |s1−s2|
+
+▶ Opposite direction
+  s1+s2
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Time to meet (opposite): d/(s1+s2)
+  • Time to overtake (same): d/(s1−s2)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Convert to same units first
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Two cars 60 & 40, opposite, 300 km apart. Meet?
+Solution: 300/100=3 hrs.
+
+Example 2: Same direction 60 & 40, 20 km behind. Overtake?
+Solution: 20/20=1 hr.
+
+Example 3: Two trains 72 and 54 km/h opposite; combined length 250 m. Cross time?
+Solution: 126·5/18=35 m/s; 250/35≈7.14 s.
+
+Example 4: A at 5 km/h, B at 6 km/h same direction from 2 km. Meet time?
+Solution: 2 hrs.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Adding when should subtract
+  ✗ Wrong unit again
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Air traffic, radar closure rates, race strategy
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Relative speed formula?
+A1. Sum/diff.
+
+Q2. Why subtract for same direction?
+A2. Slower recedes at that rate.
+
+Q3. Two ships approaching?
+A3. Sum of speeds.
+
+Q4. Overtaking scenario?
+A4. Same direction, subtract.
+
+Q5. Application?
+A5. Collision avoidance.
+
+QUICK SUMMARY
+------------------------------
+  ★ Opposite: sum, Same: diff
+  ★ Convert units first
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

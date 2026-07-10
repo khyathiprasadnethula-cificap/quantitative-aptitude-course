@@ -1,0 +1,23 @@
+FOUNDATION EXAM — INSTRUCTIONS
+================================================
+Format: 100 MCQs, 4 options each
+Duration: 120 minutes
+Passing: 60%
+Difficulty split:
+  Easy    Q1–Q40
+  Medium  Q41–Q80
+  Hard    Q81–Q100
+
+Rules:
+1. No calculators.
+2. Attempt every question — no negative marking on this paper.
+3. Manage time: about 1.2 minutes per question.
+4. Skip and return: mark tough ones and come back.
+5. Verify units, bases, and question wording carefully.
+
+Scoring band:
+  90–100  Outstanding
+  80–89   Excellent
+  70–79   Very Good
+  60–69   Pass
+  <60     Needs Revision — return to weak modules and redo cumulative assessments.

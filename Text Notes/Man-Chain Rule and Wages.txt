@@ -1,0 +1,87 @@
+Man-Chain Rule and Wages — STUDY NOTES
+============================================================
+Module: Module 2: Time and Work
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Apply chain rule M1D1H1/W1 = M2D2H2/W2
+  • Distribute wages fairly
+
+INTRODUCTION
+------------------------------
+Chain rule extends Time & Work to multiple variables — men, days, hours, work — and enables wage distribution proportional to actual work done.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Chain rule
+  (Men×Days×Hours)/Work = constant
+
+▶ Wages
+  Split in ratio of individual work contributions
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Chain: M1·D1·H1/W1 = M2·D2·H2/W2
+  • Wage share: Wage_i = Total × (rate_i × time_i)/Σ(rate·time)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Set up ratio, cancel common terms
+  ✓ Keep units consistent (hrs/day)
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: 15 men, 6 hr/day finish in 20 days. 20 men, 8 hr/day?
+Solution: 15·20·6 = 20·x·8 → x = 11.25 days.
+
+Example 2: A(1/8) + B(1/12) finish in 4.8 days for ₹800. B's share?
+Solution: Rates 3:2 → B = 800·2/5 = 320.
+
+Example 3: 6 men or 9 women finish in 24 days. 4 men + 6 women?
+Solution: Men rate 1/144, women 1/216; combined 4/144+6/216 = 1/36+1/36 = 2/36 → 18 days.
+
+Example 4: 12 workers, 8 hrs, 10 days do 240 units. 15 workers, 6 hrs, 12 days?
+Solution: (15·6·12)/240 vs (12·8·10)/240 → work = 240·(1080/960)=270 units.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Missing an H or W term
+  ✗ Splitting wages by time not rate
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Contracting, gig platforms, factory shifts
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Wages ratio if A:B rate = 5:3?
+A1. 5:3.
+
+Q2. Chain rule constant?
+A2. Man-hours per unit work.
+
+Q3. Why not split by time?
+A3. Time-only ignores efficiency.
+
+Q4. Handling women+men?
+A4. Convert to a common unit.
+
+Q5. Extra worker joins midway?
+A5. Split into phases.
+
+QUICK SUMMARY
+------------------------------
+  ★ Product of factors ∝ work
+  ★ Wages by work, not time
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

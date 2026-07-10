@@ -1,0 +1,90 @@
+Partnerships — STUDY NOTES
+============================================================
+Module: Module 9: Partnerships
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute profit share by capital·time
+  • Handle working vs sleeping partners
+
+INTRODUCTION
+------------------------------
+In partnerships, profit is divided in proportion to (capital × time invested), plus separate salary for working partners.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Simple partnership
+  Same time period → ratio of capitals
+
+▶ Compound partnership
+  Different periods → ratio of capital×time
+
+▶ Working partner
+  Receives salary/commission before profit split
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Share: Profit·(C_i·T_i)/Σ(C·T)
+  • Working partner: Salary + share
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Convert months, then multiply
+  ✓ Deduct salaries before splitting
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: A invests 5000 for 12 mo, B 8000 for 9 mo. Profit 3700. Shares?
+Solution: 5·12:8·9=60:72=5:6 → A=1500? Let's redo: 60+72=132; A=3700·60/132≈1682; B≈2018.
+
+Example 2: A ₹40k, B ₹60k for a year; profit ₹25k. A's share?
+Solution: 2:3 → 10000.
+
+Example 3: A ₹10k full year, B ₹15k for 8 mo, profit ₹4200. B?
+Solution: 10·12:15·8=120:120=1:1 → 2100.
+
+Example 4: Working partner gets 10% salary of ₹20000 profit, rest split by capital 2:3. A(working)?
+Solution: 2000 + 18000·2/5 = 9200.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Ignoring time factor
+  ✗ Forgetting salary
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Startups, real-estate JV, family businesses
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Why capital×time?
+A1. Reflects opportunity cost.
+
+Q2. Working partner benefit?
+A2. Extra salary/commission.
+
+Q3. If capitals equal, time 1:2?
+A3. 1:2.
+
+Q4. Two partners same C×T?
+A4. 1:1.
+
+Q5. Real risks?
+A5. Liability, dispute over shares.
+
+QUICK SUMMARY
+------------------------------
+  ★ Split by C×T
+  ★ Handle salaries first
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

@@ -1,0 +1,91 @@
+Proportions — STUDY NOTES
+============================================================
+Module: Module 7: Ratios & Proportions
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Recognize direct and inverse proportions
+  • Solve variation problems
+
+INTRODUCTION
+------------------------------
+Proportion equates two ratios. Direct/inverse variations model countless real-world relationships.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Direct
+  a ∝ b → a=kb
+
+▶ Inverse
+  a ∝ 1/b → ab=k
+
+▶ Joint
+  a ∝ bc, etc.
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Mean proportional: √(a·b)
+  • Third proportional: b²/a
+  • Fourth proportional: bc/a
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ If a:b::c:d, then ad=bc
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Fourth proportional of 3,6,9?
+Solution: 18.
+
+Example 2: Mean of 4 & 25?
+Solution: 10.
+
+Example 3: If 5 workers finish in 12 days, 10 workers?
+Solution: 6 (inverse).
+
+Example 4: A varies directly as B; A=8 when B=4. A when B=10?
+Solution: 20.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Applying direct when inverse
+  ✗ Missing constant of variation
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Physics (Ohm's law), engineering scaling, economics
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Third proportional to 4, 8?
+A1. 16.
+
+Q2. Direct vs inverse examples?
+A2. Distance vs time at fixed speed = direct; workers vs days = inverse.
+
+Q3. Joint variation example?
+A3. V = πr²h.
+
+Q4. Cross-multiplication rule?
+A4. ad = bc.
+
+Q5. Continued proportion?
+A5. a:b = b:c.
+
+QUICK SUMMARY
+------------------------------
+  ★ Direct = kb, inverse = k/b
+  ★ Cross-multiply
+  ★ Know mean/third/fourth
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

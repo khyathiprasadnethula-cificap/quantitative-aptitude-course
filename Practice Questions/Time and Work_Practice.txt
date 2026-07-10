@@ -1,0 +1,37 @@
+Time and Work — 10 Practice Questions
+============================================================
+
+
+Q1. A does work in 12 days, B in 18. Together?
+
+Q2. A twice as good as B; together finish in 10 days. A alone?
+
+Q3. A and B in 8, B and C in 12, A and C in 16. All three?
+
+Q4. A works 4 days, leaves; B finishes rest in 6 days. A=12 days, B=?
+
+Q5. A=10, B=15 days. Together?
+
+Q6. Why LCM assumption works?
+
+Q7. Wages split rule?
+
+Q8. Alternate day trick?
+
+Q9. A does 1/3 in 5 days; total?
+
+Q10. Additional practice on Time and Work: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: LCM 36; A=3, B=2 → 5/day → 36/5 = 7.2 days.
+Q2: Ratio 2:1; A does 2/3 → 10·3/2 = 15 days.
+Q3: Add pairs: 2(A+B+C)=1/8+1/12+1/16 = 13/48 → A+B+C=13/96 → 96/13 days.
+Q4: A did 4/12=1/3; B did 2/3 in 6 → B alone = 9 days.
+Q5: 1/10+1/15=1/6 → 6 days.
+Q6: Removes fractions; keeps ratios intact.
+Q7: In ratio of work done, not time worked.
+Q8: Compute 2-day work; extend to n cycles.
+Q9: 15 days.
+Q10: Apply the primary formula for this topic and verify with a second method.

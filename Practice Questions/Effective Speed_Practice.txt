@@ -1,0 +1,37 @@
+Effective Speed — 10 Practice Questions
+============================================================
+
+
+Q1. Down 20, Up 12. Boat & Stream?
+
+Q2. Boat 10, stream 2. Time for 24 km down?
+
+Q3. Boat covers 30 down and 18 up in same 3 hrs. Speeds?
+
+Q4. Escalator moves 2 steps/s; man 3 steps/s up 60 step escalator. Time?
+
+Q5. Why avg of down+up gives boat?
+
+Q6. Difference gives?
+
+Q7. Wind & plane example?
+
+Q8. If stream>boat?
+
+Q9. Practical scenario?
+
+Q10. Additional practice on Effective Speed: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: B=16, S=4.
+Q2: 24/12=2 hrs.
+Q3: Down 10, up 6 → B=8, S=2.
+Q4: 60/5=12s.
+Q5: Cancels stream.
+Q6: 2× stream.
+Q7: Same formulas.
+Q8: Boat drifts backward.
+Q9: Rowing tests.
+Q10: Apply the primary formula for this topic and verify with a second method.

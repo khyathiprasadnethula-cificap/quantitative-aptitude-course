@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Problems on Trains — Cheat Sheet</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-8 px-4 shadow-lg">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-xs uppercase tracking-widest text-blue-100">Module 12: Time, Speed &amp; Distance</div>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">Problems on Trains</h1>
+    <p class="mt-3 text-blue-100 max-w-3xl">Train problems combine relative speed with train length. Always include the length that must be crossed.</p>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🎯 Learning Objectives</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Handle crossing poles, platforms, other trains</span></li><li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Convert units carefully</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📘 Key Concepts</h2>
+    <div class="grid md:grid-cols-2 gap-4"><div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Crossing a point</h3><p class="text-gray-700 leading-relaxed">length/speed</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Crossing a platform</h3><p class="text-gray-700 leading-relaxed">(train + platform)/speed</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Crossing another train</h3><p class="text-gray-700 leading-relaxed">(sum of lengths)/relative speed</p></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🧮 Important Formulas</h2>
+    <div class="grid md:grid-cols-2 gap-3"><div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Distance to cross</div><div class="font-mono text-lg text-gray-800 mt-1">train_length + object_length</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Same-direction cross</div><div class="font-mono text-lg text-gray-800 mt-1">(L1+L2)/(s1−s2)</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚡ Shortcut Techniques</h2>
+    <ul class="space-y-2">
+      <li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Use m/s directly by converting km/h × 5/18</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📝 Solved Examples</h2>
+    <div class="space-y-3"><div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 1</div><div class="text-gray-800 mb-2">Train 150 m at 72 km/h, pole time?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 150/20=7.5 s.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 2</div><div class="text-gray-800 mb-2">300 m platform + 100 m train at 36 km/h?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 400/10=40 s.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 3</div><div class="text-gray-800 mb-2">Two trains 150 &amp; 200 m at 40 &amp; 60 km/h opposite?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 350/(100·5/18)=12.6 s.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 4</div><div class="text-gray-800 mb-2">Train crosses man in 6 s at 54 km/h. Length?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 6·15=90 m.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚠️ Common Mistakes</h2>
+    <ul class="space-y-2">
+      <li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Forgetting to add lengths</li><li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Unit mix</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌍 Real World Applications</h2>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 text-teal-900">Railway scheduling, tunnel design</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">💼 Placement / Interview Questions</h2>
+    <div class="space-y-3"><div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q1. Cross platform formula?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> (train+platform)/speed.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q2. Two trains same direction crossing time?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> (L1+L2)/(s1−s2).</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q3. Man vs train?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Just train length.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q4. Km/h to m/s?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> ×5/18.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q5. Real design?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Signal spacing.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌟 Quick Summary</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Add lengths</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Convert units</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Use relative speed</li>
+    </ul>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl p-6 shadow-lg">
+    <h2 class="text-2xl font-bold mb-3">💡 Placement Tips</h2>
+    <ul class="space-y-2 text-purple-50">
+      <li>• Read the question twice before starting — many MCQs hide the trick in phrasing.</li>
+      <li>• Track units, bases, and sign conventions carefully.</li>
+      <li>• Prefer shortcut methods during timed rounds; verify with a second approach if time allows.</li>
+      <li>• Practice at least 20 MCQs per topic before your placement drives.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="bg-gray-900 text-gray-300 text-center py-4 mt-10">
+  <p class="text-sm">BeRabbit • Quantitative Aptitude • Problems on Trains</p>
+</footer>
+</body>
+</html>

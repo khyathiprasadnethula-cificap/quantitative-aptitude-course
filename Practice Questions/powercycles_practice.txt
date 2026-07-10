@@ -1,0 +1,97 @@
+# Power Cycles - Practice Questions
+
+### 1.
+
+Find the last digit of the following numbers using power cycles:
+
+a) 2¹⁷
+b) 3¹³
+c) 7¹¹
+
+---
+
+### 2.
+
+Determine the last digit of:
+
+a) 8²⁵
+b) 9³⁴
+c) 4¹⁹
+
+---
+
+### 3.
+
+Write the power cycles for the following digits:
+
+* 2
+* 3
+* 4
+* 7
+* 8
+* 9
+
+Also mention the cycle length of each.
+
+---
+
+### 4.
+
+Find the unit digit of:
+
+a) 12²³
+b) 23¹⁵
+c) 38⁹
+
+(Hint: Consider only the last digit of the base.)
+
+---
+
+### 5.
+
+Explain the steps to find the unit digit of a large power using the power cycle method.
+
+---
+
+### 6.
+
+Find the last digit of:
+
+a) 17²⁰
+b) 29¹⁸
+c) 54²¹
+
+---
+
+### 7.
+
+A student claims that the last digit of 2¹⁶ is 2.
+
+Is the statement correct? Justify your answer using the power cycle.
+
+---
+
+### 8.
+
+Find the last digit of:
+
+a) 5⁴⁵
+b) 6⁸⁹
+c) 10¹²
+
+Explain why the answer is immediate.
+
+---
+
+### 9.
+
+A computer generates the value of 7¹⁰⁰. Without calculating the entire number, determine its last digit using the power cycle.
+
+---
+
+### 10.
+
+A coding challenge asks you to find the last digit of 8¹²³ in less than one second.
+
+Solve the problem using the power cycle method and explain each step.
+

@@ -1,0 +1,37 @@
+Ages — 10 Practice Questions
+============================================================
+
+
+Q1. Father is 3× son; 5 yrs ago 5×. Present?
+
+Q2. Ratio of ages 5:7 now, sum 60. Ages?
+
+Q3. A is 3 yrs older than B; product 108. Ages?
+
+Q4. 10 yrs hence age = twice age 10 yrs back. Present?
+
+Q5. Sum-of-ages puzzle strategy?
+
+Q6. Ratio 4:5 now, difference 3?
+
+Q7. If A=2B and 5 yrs ago A=3B?
+
+Q8. Average age drops?
+
+Q9. Real: cricket team avg age example?
+
+Q10. Additional practice on Ages: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 3s−5=5(s−5)→2s=20→s=10, father 30.
+Q2: 5x+7x=60 → x=5 → 25,35.
+Q3: B(B+3)=108 → B=9, A=12.
+Q4: x+10=2(x−10) → x=30.
+Q5: Two linear equations.
+Q6: x=3 → 12,15.
+Q7: A=20,B=10.
+Q8: New joiner younger.
+Q9: Common placement Q.
+Q10: Apply the primary formula for this topic and verify with a second method.

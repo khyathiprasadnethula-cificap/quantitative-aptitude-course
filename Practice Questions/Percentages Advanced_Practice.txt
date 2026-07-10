@@ -1,0 +1,37 @@
+Percentages Advanced — 10 Practice Questions
+============================================================
+
+
+Q1. Sugar price rises 25%; reduce consumption by?
+
+Q2. Population 10000 grows 10% p.a. for 2 yrs?
+
+Q3. A = 20% more than B; B = 25% less than C. A vs C?
+
+Q4. Salary hiked 10%, then cut 10%. Original vs final?
+
+Q5. Price ↑ 30%, consumption should ↓?
+
+Q6. Two successive 10% hikes?
+
+Q7. Population declines 5% then grows 5%. Net?
+
+Q8. If x is 25% of y, y is what % of x?
+
+Q9. Real interpretation: real vs nominal?
+
+Q10. Additional practice on Percentages Advanced: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 25/125=20%.
+Q2: 10000·1.21=12100.
+Q3: 1.2·0.75=0.9 → A=90% of C, 10% less.
+Q4: 0.99 → 1% lower.
+Q5: 30/130 ≈ 23.08%.
+Q6: 21%.
+Q7: −0.25%.
+Q8: 400%.
+Q9: Adjusted for inflation.
+Q10: Apply the primary formula for this topic and verify with a second method.

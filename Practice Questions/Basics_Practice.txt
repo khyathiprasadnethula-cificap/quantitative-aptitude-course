@@ -1,0 +1,37 @@
+Basics — 10 Practice Questions
+============================================================
+
+
+Q1. 5!?
+
+Q2. How many 3-digit numbers from 1..9 no repeat?
+
+Q3. Ways to seat 4 in a row?
+
+Q4. Choose 3 of 10?
+
+Q5. Diff perm vs comb?
+
+Q6. nP2 vs nC2?
+
+Q7. Symmetry?
+
+Q8. Why 0!=1?
+
+Q9. Applications?
+
+Q10. Additional practice on Basics: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 120.
+Q2: 9·8·7=504.
+Q3: 24.
+Q4: 120.
+Q5: Order matters vs not.
+Q6: P has extra factor 2!.
+Q7: nCr=nC(n−r).
+Q8: Empty product convention.
+Q9: Cryptography key spaces.
+Q10: Apply the primary formula for this topic and verify with a second method.

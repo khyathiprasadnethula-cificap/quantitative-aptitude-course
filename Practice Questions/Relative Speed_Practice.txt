@@ -1,0 +1,37 @@
+Relative Speed — 10 Practice Questions
+============================================================
+
+
+Q1. Two cars 60 & 40, opposite, 300 km apart. Meet?
+
+Q2. Same direction 60 & 40, 20 km behind. Overtake?
+
+Q3. Two trains 72 and 54 km/h opposite; combined length 250 m. Cross time?
+
+Q4. A at 5 km/h, B at 6 km/h same direction from 2 km. Meet time?
+
+Q5. Relative speed formula?
+
+Q6. Why subtract for same direction?
+
+Q7. Two ships approaching?
+
+Q8. Overtaking scenario?
+
+Q9. Application?
+
+Q10. Additional practice on Relative Speed: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 300/100=3 hrs.
+Q2: 20/20=1 hr.
+Q3: 126·5/18=35 m/s; 250/35≈7.14 s.
+Q4: 2 hrs.
+Q5: Sum/diff.
+Q6: Slower recedes at that rate.
+Q7: Sum of speeds.
+Q8: Same direction, subtract.
+Q9: Collision avoidance.
+Q10: Apply the primary formula for this topic and verify with a second method.

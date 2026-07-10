@@ -1,0 +1,37 @@
+Remainder Cycles — 10 Practice Questions
+============================================================
+
+
+Q1. Remainder of 7^100 by 5?
+
+Q2. Remainder of 25^25 by 26?
+
+Q3. Remainder of 2^50 by 7?
+
+Q4. Remainder of 15! by 17?
+
+Q5. Remainder of 2^32 by 7?
+
+Q6. Remainder of 3^100 by 5?
+
+Q7. State Fermat's little theorem.
+
+Q8. Remainder of 128^1000 by 153?
+
+Q9. Why is negative remainder useful?
+
+Q10. Additional practice on Remainder Cycles: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 7≡2, 2^4≡1 → 2^100=(2^4)^25 ≡1.
+Q2: 25 ≡ −1 → (−1)^25 = −1 ≡ 25.
+Q3: 2^3=8≡1; 50 mod 3=2 → 2²=4.
+Q4: By Wilson: 16! ≡ −1, so 15! ≡ −1/16 ≡ 1.
+Q5: 2^3≡1; 32 mod 3=2 →4.
+Q6: 3^4≡1 →1.
+Q7: a^(p-1) ≡1 mod p for prime p, gcd(a,p)=1.
+Q8: Use Euler φ(153)=96; 1000 mod 96=40 → compute 128^40 mod 153.
+Q9: Simplifies to smaller magnitude for faster mental math.
+Q10: Apply the primary formula for this topic and verify with a second method.

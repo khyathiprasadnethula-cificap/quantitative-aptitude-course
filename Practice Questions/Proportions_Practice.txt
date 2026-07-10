@@ -1,0 +1,37 @@
+Proportions — 10 Practice Questions
+============================================================
+
+
+Q1. Fourth proportional of 3,6,9?
+
+Q2. Mean of 4 & 25?
+
+Q3. If 5 workers finish in 12 days, 10 workers?
+
+Q4. A varies directly as B; A=8 when B=4. A when B=10?
+
+Q5. Third proportional to 4, 8?
+
+Q6. Direct vs inverse examples?
+
+Q7. Joint variation example?
+
+Q8. Cross-multiplication rule?
+
+Q9. Continued proportion?
+
+Q10. Additional practice on Proportions: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 18.
+Q2: 10.
+Q3: 6 (inverse).
+Q4: 20.
+Q5: 16.
+Q6: Distance vs time at fixed speed = direct; workers vs days = inverse.
+Q7: V = πr²h.
+Q8: ad = bc.
+Q9: a:b = b:c.
+Q10: Apply the primary formula for this topic and verify with a second method.

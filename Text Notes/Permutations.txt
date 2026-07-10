@@ -1,0 +1,95 @@
+Permutations — STUDY NOTES
+============================================================
+Module: Module 13: Permutations & Combinations
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Handle constraints (together, apart, specific position)
+  • Cover repetition and circular arrangements
+
+INTRODUCTION
+------------------------------
+Permutations arrange distinct or partially identical items with rules.
+
+KEY CONCEPTS
+------------------------------
+
+▶ With repetition
+  n^r
+
+▶ Distinct items in row
+  n!
+
+▶ Circular
+  (n−1)!
+
+▶ Identical items
+  n!/(p!·q!…)
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Distinct row: n!
+  • Circular: (n−1)!
+  • Necklace: (n−1)!/2
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Together: bundle group, permute inside
+  ✓ Apart: total − together
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Arrangements of LEADER letters?
+Solution: 6!/2!=360 (E repeats).
+
+Example 2: 6 people around round table?
+Solution: 5!=120.
+
+Example 3: Word 'BANANA' arrangements?
+Solution: 6!/(3!2!)=60.
+
+Example 4: 4 boys & 3 girls; all girls together?
+Solution: 5!·3!=720.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Missing repetition division
+  ✗ Wrong circular formula
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Playlists, tournament brackets, seating
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Circular formula?
+A1. (n−1)!.
+
+Q2. Beads on necklace?
+A2. (n−1)!/2 (reflections).
+
+Q3. Repeated letters?
+A3. Divide by factorials of repeats.
+
+Q4. Together constraint?
+A4. Bundle.
+
+Q5. Not-together?
+A5. Place gaps then insert.
+
+QUICK SUMMARY
+------------------------------
+  ★ Row=n!
+  ★ Circular=(n-1)!
+  ★ Repeats divide
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

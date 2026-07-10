@@ -1,0 +1,37 @@
+Pipes and Cisterns — 10 Practice Questions
+============================================================
+
+
+Q1. A fills in 6h, B in 8h. Together?
+
+Q2. A fills in 5h, leak empties full tank in 30h. Time to fill?
+
+Q3. Two pipes fill in 12 and 15 min; both open, first closes after 3 min. Total?
+
+Q4. Outlet empties in 10h; inlet added, tank empties in 15h. Inlet time?
+
+Q5. Tank 100L, in 10L/min out 4L/min. Time?
+
+Q6. Why LCM works here too?
+
+Q7. What if net = 0?
+
+Q8. How model 3 pipes?
+
+Q9. Practical use?
+
+Q10. Additional practice on Pipes and Cisterns: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: LCM 24; A=4, B=3 → 7/hr → 24/7 hrs.
+Q2: 1/5−1/30 = 5/30 → 6 hrs.
+Q3: Combined rate 1/12+1/15=9/60; 3 min → 27/60; remaining 33/60 with 1/15 → 33/60 ÷ 1/15 = 8.25 min. Total 11.25 min.
+Q4: 1/10−1/x=1/15 → x=30h.
+Q5: 100/6 ≈ 16.67 min.
+Q6: Same rate arithmetic.
+Q7: Tank never fills.
+Q8: Sum signed rates.
+Q9: Sewage/water systems.
+Q10: Apply the primary formula for this topic and verify with a second method.

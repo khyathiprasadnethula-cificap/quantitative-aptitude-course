@@ -1,0 +1,37 @@
+Profit & Loss — 10 Practice Questions
+============================================================
+
+
+Q1. CP=200, SP=250. Profit%?
+
+Q2. SP=₹480 with 20% loss. CP?
+
+Q3. Sold two items at ₹100 each, +25% & −25%. Net?
+
+Q4. Marked price 500, discount 10%, profit 20%. CP?
+
+Q5. Same SP dual sale loss?
+
+Q6. If gain=CP, SP=?
+
+Q7. Dishonest dealer with 10% short weight?
+
+Q8. Convert profit on SP to CP?
+
+Q9. Why % always on CP?
+
+Q10. Additional practice on Profit & Loss: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 25%.
+Q2: 480/0.8=600.
+Q3: Loss 6.25%.
+Q4: MP·0.9=CP·1.2 → CP=375.
+Q5: r²/100 %.
+Q6: 2·CP.
+Q7: Gain=100/(90)·100−100=11.11%.
+Q8: p/(100−p)·100.
+Q9: CP is invested capital.
+Q10: Apply the primary formula for this topic and verify with a second method.

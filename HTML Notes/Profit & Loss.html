@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Profit &amp; Loss — Cheat Sheet</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="bg-gradient-to-r from-blue-700 to-indigo-700 text-white py-8 px-4 shadow-lg">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-xs uppercase tracking-widest text-blue-100">Module 5: Profit &amp; Loss</div>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">Profit &amp; Loss</h1>
+    <p class="mt-3 text-blue-100 max-w-3xl">Profit &amp; Loss puts percentages into commercial context. Master the base (CP), and everything else follows.</p>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🎯 Learning Objectives</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Compute CP, SP, profit%, loss%</span></li><li class="bg-white rounded-lg p-3 shadow-sm border border-gray-200 flex gap-2"><span class="text-blue-600">✓</span><span>Handle marked price and multiple articles</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📘 Key Concepts</h2>
+    <div class="grid md:grid-cols-2 gap-4"><div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Definitions</h3><p class="text-gray-700 leading-relaxed">CP=cost price, SP=selling price, MP=marked price</p></div>
+<div class="bg-white rounded-lg shadow p-5 border-l-4 border-blue-500"><h3 class="font-bold text-lg text-blue-800 mb-2">Profit/Loss</h3><p class="text-gray-700 leading-relaxed">Profit=SP−CP, Loss=CP−SP; % on CP</p></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🧮 Important Formulas</h2>
+    <div class="grid md:grid-cols-2 gap-3"><div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Profit%</div><div class="font-mono text-lg text-gray-800 mt-1">(SP−CP)/CP·100</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">Loss%</div><div class="font-mono text-lg text-gray-800 mt-1">(CP−SP)/CP·100</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">SP</div><div class="font-mono text-lg text-gray-800 mt-1">CP·(1±r/100)</div></div>
+<div class="bg-yellow-50 rounded-lg p-4 border border-yellow-300"><div class="font-semibold text-yellow-900">CP</div><div class="font-mono text-lg text-gray-800 mt-1">SP/(1±r/100)</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚡ Shortcut Techniques</h2>
+    <ul class="space-y-2">
+      <li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Selling two items at same SP, one at r% profit and one at r% loss → always loss = r²/100 %</li><li class="bg-orange-50 border-l-4 border-orange-400 p-3 rounded"><span class="font-semibold text-orange-800">Tip:</span> Gain% = (goods left/goods sold)·100 for false-weight problems</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">📝 Solved Examples</h2>
+    <div class="space-y-3"><div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 1</div><div class="text-gray-800 mb-2">CP=200, SP=250. Profit%?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 25%.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 2</div><div class="text-gray-800 mb-2">SP=₹480 with 20% loss. CP?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> 480/0.8=600.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 3</div><div class="text-gray-800 mb-2">Sold two items at ₹100 each, +25% &amp; −25%. Net?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> Loss 6.25%.</div></div>
+<div class="bg-white rounded-lg p-5 shadow border border-gray-200"><div class="font-semibold text-gray-900 mb-2">Example 4</div><div class="text-gray-800 mb-2">Marked price 500, discount 10%, profit 20%. CP?</div><div class="bg-green-50 p-3 rounded text-gray-800"><span class="font-semibold text-green-800">Solution:</span> MP·0.9=CP·1.2 → CP=375.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">⚠️ Common Mistakes</h2>
+    <ul class="space-y-2">
+      <li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Computing % on SP</li><li class="bg-red-50 border-l-4 border-red-400 p-3 rounded text-red-900">✗ Ignoring the same-SP loss trick</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌍 Real World Applications</h2>
+    <div class="grid md:grid-cols-3 gap-3">
+      <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 text-teal-900">Retail pricing, e-commerce, resale platforms</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">💼 Placement / Interview Questions</h2>
+    <div class="space-y-3"><div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q1. Same SP dual sale loss?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> r²/100 %.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q2. If gain=CP, SP=?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> 2·CP.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q3. Dishonest dealer with 10% short weight?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> Gain=100/(90)·100−100=11.11%.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q4. Convert profit on SP to CP?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> p/(100−p)·100.</div></div>
+<div class="bg-indigo-50 rounded-lg p-4 border border-indigo-200"><div class="font-semibold text-indigo-900 mb-1">Q5. Why % always on CP?</div><div class="text-gray-800"><span class="font-semibold">Answer:</span> CP is invested capital.</div></div></div>
+  </section>
+
+  <section>
+    <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-blue-500 pb-2 mb-4">🌟 Quick Summary</h2>
+    <ul class="grid md:grid-cols-2 gap-3">
+      <li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ % always on CP</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Same-SP trick</li><li class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-blue-900">★ Reverse from SP</li>
+    </ul>
+  </section>
+
+  <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl p-6 shadow-lg">
+    <h2 class="text-2xl font-bold mb-3">💡 Placement Tips</h2>
+    <ul class="space-y-2 text-purple-50">
+      <li>• Read the question twice before starting — many MCQs hide the trick in phrasing.</li>
+      <li>• Track units, bases, and sign conventions carefully.</li>
+      <li>• Prefer shortcut methods during timed rounds; verify with a second approach if time allows.</li>
+      <li>• Practice at least 20 MCQs per topic before your placement drives.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="bg-gray-900 text-gray-300 text-center py-4 mt-10">
+  <p class="text-sm">BeRabbit • Quantitative Aptitude • Profit &amp; Loss</p>
+</footer>
+</body>
+</html>

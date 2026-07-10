@@ -1,0 +1,37 @@
+Permutations — 10 Practice Questions
+============================================================
+
+
+Q1. Arrangements of LEADER letters?
+
+Q2. 6 people around round table?
+
+Q3. Word 'BANANA' arrangements?
+
+Q4. 4 boys & 3 girls; all girls together?
+
+Q5. Circular formula?
+
+Q6. Beads on necklace?
+
+Q7. Repeated letters?
+
+Q8. Together constraint?
+
+Q9. Not-together?
+
+Q10. Additional practice on Permutations: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 6!/2!=360 (E repeats).
+Q2: 5!=120.
+Q3: 6!/(3!2!)=60.
+Q4: 5!·3!=720.
+Q5: (n−1)!.
+Q6: (n−1)!/2 (reflections).
+Q7: Divide by factorials of repeats.
+Q8: Bundle.
+Q9: Place gaps then insert.
+Q10: Apply the primary formula for this topic and verify with a second method.

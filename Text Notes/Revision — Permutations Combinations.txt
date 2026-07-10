@@ -1,0 +1,44 @@
+Revision — Permutations Combinations
+============================================================
+
+
+## Basics
+----------------------------------------
+Key Formulas:
+  • nPr: n!/(n−r)!
+  • nCr: n!/(r!(n−r)!)
+  • Identity: nCr = nC(n−r)
+Shortcut Tricks:
+  ✓ Choose small r to compute nCr fast
+  ✓ Use symmetry
+One-liner Summary:
+  ★ Order matters ⇒ P; else C
+  ★ Learn factorial fast
+
+## Permutations
+----------------------------------------
+Key Formulas:
+  • Distinct row: n!
+  • Circular: (n−1)!
+  • Necklace: (n−1)!/2
+Shortcut Tricks:
+  ✓ Together: bundle group, permute inside
+  ✓ Apart: total − together
+One-liner Summary:
+  ★ Row=n!
+  ★ Circular=(n-1)!
+  ★ Repeats divide
+
+## Combinations
+----------------------------------------
+Key Formulas:
+  • Combinations: nCr
+  • Sum: ΣnCr = 2^n
+  • Pascal: nCr = (n−1)C(r−1)+(n−1)Cr
+Shortcut Tricks:
+  ✓ Use complementary for 'at least' problems
+  ✓ Split into cases when constraints apply
+One-liner Summary:
+  ★ Order-free
+  ★ Use identities
+  ★ Cases for constraints

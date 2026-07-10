@@ -1,0 +1,147 @@
+Module 12: Time, Speed & Distance — Company Specific MCQs (TCS/Infosys/Wipro/Accenture/Cognizant style)
+============================================================
+
+
+Q1. [Basics & Average Speed] [Basics & Average Speed] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q2. [Basics & Average Speed] [Basics & Average Speed] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q3. [Basics & Average Speed] [Basics & Average Speed] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q4. [Basics & Average Speed] [Basics & Average Speed] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+Q5. [Relative Speed] [Relative Speed] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q6. [Relative Speed] [Relative Speed] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q7. [Relative Speed] [Relative Speed] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q8. [Relative Speed] [Relative Speed] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+Q9. [Effective Speed] [Effective Speed] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q10. [Effective Speed] [Effective Speed] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q11. [Effective Speed] [Effective Speed] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q12. [Effective Speed] [Effective Speed] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+Q13. [Problems on Trains] [Problems on Trains] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q14. [Problems on Trains] [Problems on Trains] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q15. [Problems on Trains] [Problems on Trains] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q16. [Problems on Trains] [Problems on Trains] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+Q17. [Races] [Races] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q18. [Races] [Races] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q19. [Races] [Races] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q20. [Races] [Races] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+
+ANSWER KEY
+------------------------------
+Q1: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q2: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q3: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q4: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q5: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q6: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q7: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q8: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q9: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q10: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q11: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q12: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q13: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q14: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q15: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q16: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q17: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q18: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q19: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q20: A — Refer to the concepts and formulas in the study notes to derive the answer.

@@ -1,0 +1,37 @@
+Cards & Miscellaneous — 10 Practice Questions
+============================================================
+
+
+Q1. Prob of drawing an ace?
+
+Q2. Prob of a spade OR king?
+
+Q3. Two cards, both queens?
+
+Q4. Face card?
+
+Q5. Bayes' theorem?
+
+Q6. Prob(red king)?
+
+Q7. Prob of hearts flush from 5-card hand?
+
+Q8. Conditional example?
+
+Q9. Prob of drawing a card > 10?
+
+Q10. Additional practice on Cards & Miscellaneous: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 4/52=1/13.
+Q2: 13/52+4/52−1/52=16/52.
+Q3: 4/52·3/51=1/221.
+Q4: 12/52=3/13.
+Q5: P(A|B)=P(B|A)P(A)/P(B).
+Q6: 2/52.
+Q7: 13C5/52C5.
+Q8: Medical test positive rate.
+Q9: 16/52 including face+10.
+Q10: Apply the primary formula for this topic and verify with a second method.

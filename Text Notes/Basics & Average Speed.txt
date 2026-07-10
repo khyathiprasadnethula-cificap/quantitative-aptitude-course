@@ -1,0 +1,89 @@
+Basics & Average Speed — STUDY NOTES
+============================================================
+Module: Module 12: Time, Speed & Distance
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Use D=S·T
+  • Compute average speed correctly
+
+INTRODUCTION
+------------------------------
+Speed = Distance/Time. Every TSD problem starts here.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Units
+  km/h ↔ m/s multiply by 5/18
+
+▶ Average speed
+  Total distance/Total time (harmonic for equal distances)
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Distance: S·T
+  • Avg speed (equal d): 2xy/(x+y)
+  • Conversion: 1 m/s = 3.6 km/h
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Cross-multiply speed and time when distance constant
+  ✓ 5/18 for km→m conversion
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Speed 60 km/h → m/s?
+Solution: 16.67.
+
+Example 2: Cover 100 km at 50, return at 25. Avg?
+Solution: 2·50·25/75=33.33.
+
+Example 3: Distance 300 km in 5 hrs. Speed?
+Solution: 60.
+
+Example 4: Half at 40, half at 60. Avg?
+Solution: 48.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Averaging speeds arithmetically
+  ✗ Wrong unit
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Vehicle telematics, delivery ETAs, athletics
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Convert 90 km/h?
+A1. 25 m/s.
+
+Q2. Avg speed formula?
+A2. Harmonic for equal distance.
+
+Q3. Same time, diff speed?
+A3. Arithmetic mean works.
+
+Q4. Time to cover 200 km at 80?
+A4. 2.5 hrs.
+
+Q5. Real GPS use?
+A5. Uses average speed too.
+
+QUICK SUMMARY
+------------------------------
+  ★ D=S·T
+  ★ Use harmonic mean
+  ★ Watch units
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

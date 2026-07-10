@@ -1,0 +1,37 @@
+Simple Interest — 10 Practice Questions
+============================================================
+
+
+Q1. P=5000, R=8%, T=3. SI?
+
+Q2. Sum doubles in 8 yrs at SI. Rate?
+
+Q3. P=?, SI=1500, R=10%, T=3?
+
+Q4. Amount = 6600, SI=1600, T=4. R?
+
+Q5. SI vs CI difference for 2 yrs?
+
+Q6. Sum triples in 12 yrs SI?
+
+Q7. If SI=P?
+
+Q8. Time for money to grow 50%?
+
+Q9. SI on ₹1000 at 5% for 6 months?
+
+Q10. Additional practice on Simple Interest: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 1200.
+Q2: 12.5%.
+Q3: 5000.
+Q4: P=5000, R=1600·100/(5000·4)=8%.
+Q5: P·R²/10000.
+Q6: R=200/12≈16.67%.
+Q7: R·T=100.
+Q8: 50=R·T.
+Q9: ₹25.
+Q10: Apply the primary formula for this topic and verify with a second method.

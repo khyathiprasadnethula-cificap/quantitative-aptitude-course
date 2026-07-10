@@ -1,0 +1,239 @@
+# Remainder Cycles - MCQ Questions
+
+### 1.
+
+What is a remainder?
+A) The quotient obtained after division
+B) The value left after division
+C) The divisor
+D) The dividend
+
+**Answer:** B
+
+---
+
+### 2.
+
+Which branch of mathematics is mainly used in remainder cycle problems?
+A) Geometry
+B) Trigonometry
+C) Modular Arithmetic
+D) Algebra
+
+**Answer:** C
+
+---
+
+### 3.
+
+When powers of a number are divided by a fixed divisor, the remainders usually:
+A) Increase continuously
+B) Become zero
+C) Repeat in a cycle
+D) Become prime numbers
+
+**Answer:** C
+
+---
+
+### 4.
+
+What is the remainder when 17 is divided by 5?
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** B
+
+---
+
+### 5.
+
+What is the remainder when 20 is divided by 6?
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** B
+
+---
+
+### 6.
+
+The remainder cycle of powers of 2 when divided by 5 is:
+A) 2, 4, 8, 6
+B) 2, 4, 3, 1
+C) 1, 2, 3, 4
+D) 4, 2, 1, 3
+
+**Answer:** B
+
+---
+
+### 7.
+
+What is the cycle length of the remainders of powers of 2 divided by 5?
+A) 2
+B) 3
+C) 4
+D) 5
+
+**Answer:** C
+
+---
+
+### 8.
+
+If the exponent remainder is 0 after dividing by the cycle length, which cycle element is chosen?
+A) First
+B) Second
+C) Third
+D) Last
+
+**Answer:** D
+
+---
+
+### 9.
+
+Find the remainder when 2¹⁰ is divided by 5.
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** D
+
+---
+
+### 10.
+
+Find the remainder when 3⁷ is divided by 7.
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** C
+
+---
+
+### 11.
+
+What is the first step in solving remainder cycle problems?
+A) Divide the exponent
+B) Find the repeating cycle
+C) Multiply the numbers
+D) Find the quotient
+
+**Answer:** B
+
+---
+
+### 12.
+
+Which of the following is used to reduce very large exponents?
+A) Percentages
+B) Ratios
+C) Cycle Length
+D) Factors
+
+**Answer:** C
+
+---
+
+### 13.
+
+What is the remainder when 15 is divided by 4?
+A) 1
+B) 2
+C) 3
+D) 0
+
+**Answer:** C
+
+---
+
+### 14.
+
+Find the remainder when 25 is divided by 6.
+A) 0
+B) 1
+C) 2
+D) 3
+
+**Answer:** B
+
+---
+
+### 15.
+
+Which of the following applications commonly uses remainder cycles?
+A) Painting
+B) Cooking
+C) Cryptography
+D) Drawing
+
+**Answer:** C
+
+---
+
+### 16.
+
+Modular arithmetic is mainly used to:
+A) Find areas of shapes
+B) Simplify remainder calculations
+C) Solve equations only
+D) Measure angles
+
+**Answer:** B
+
+---
+
+### 17.
+
+Remainder cycle questions are commonly asked in:
+A) Language Tests
+B) Aptitude Exams
+C) Music Exams
+D) Biology Practicals
+
+**Answer:** B
+
+---
+
+### 18.
+
+Which value determines how the pattern repeats?
+A) Quotient
+B) Divisor
+C) Cycle Length
+D) Product
+
+**Answer:** C
+
+---
+
+### 19.
+
+Which of the following is TRUE?
+A) Remainders never repeat.
+B) Every remainder cycle has a repeating pattern.
+C) Remainders are always zero.
+D) Cycle length is always one.
+
+**Answer:** B
+
+---
+
+### 20.
+
+The main purpose of remainder cycles is to:
+A) Find HCF
+B) Find LCM
+C) Quickly solve large exponent remainder problems
+D) Find square roots
+
+**Answer:** C

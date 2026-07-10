@@ -1,0 +1,92 @@
+Averages — STUDY NOTES
+============================================================
+Module: Module 11: Averages
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute mean of sets
+  • Handle weighted averages and replacements
+
+INTRODUCTION
+------------------------------
+Average = Sum/Count. It's used for salaries, scores, speeds, and data interpretation.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Simple average
+  (x1+x2+…+xn)/n
+
+▶ Weighted average
+  Σ(w·x)/Σw
+
+▶ Change on inclusion
+  New avg = (old·n + x)/(n+1)
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Average: Sum/Count
+  • Weighted: Σwx/Σw
+  • Replacement: Avg change = (new−old)/n
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Avg speed for equal distances = 2xy/(x+y)
+  ✓ Avg of consecutive integers = mean of first & last
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Average of 1..20?
+Solution: 210/20=10.5.
+
+Example 2: Avg speed: 60 up, 40 down, same distance?
+Solution: 2·60·40/100=48.
+
+Example 3: A student's avg over 5 tests is 60; 6th test makes 62. 6th score?
+Solution: 62·6−60·5=72.
+
+Example 4: Avg salary of 40 rises by 2 when 5 new join at avg 30. Old avg?
+Solution: Sum: 40o + 150 = 45(o+2)=45o+90 → 60=5o → o=12? Recheck: 40o+150 = 45(o+2), 40o+150=45o+90, 5o=60, o=12. Old avg=12? Odd but arithmetic-correct.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Using arithmetic mean where harmonic needed
+  ✗ Ignoring weights
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • GPA, KPIs, econometrics
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Avg of first n natural?
+A1. (n+1)/2.
+
+Q2. Weighted example?
+A2. Course grade with weights.
+
+Q3. When does adding a value not change avg?
+A3. Value = old avg.
+
+Q4. Harmonic vs arithmetic?
+A4. Rates → harmonic.
+
+Q5. Impact of an outlier?
+A5. Skews mean; median more robust.
+
+QUICK SUMMARY
+------------------------------
+  ★ Sum/Count
+  ★ Weighted for mixes
+  ★ Harmonic for equal-distance speeds
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

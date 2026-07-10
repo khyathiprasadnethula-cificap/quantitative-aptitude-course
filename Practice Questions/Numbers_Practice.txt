@@ -1,0 +1,37 @@
+Numbers — 10 Practice Questions
+============================================================
+
+
+Q1. Find the number of factors of 360.
+
+Q2. Sum of first 50 natural numbers?
+
+Q3. Is 1001 divisible by 11?
+
+Q4. Find the smallest 4-digit number divisible by 24.
+
+Q5. Why is 1 not a prime number?
+
+Q6. Find the unit digit of 7^105.
+
+Q7. How many primes are below 100?
+
+Q8. Product of factors of 36?
+
+Q9. Highest power of 5 in 100!?
+
+Q10. Additional practice on Numbers: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 360 = 2³·3²·5¹ → factors = (3+1)(2+1)(1+1) = 24.
+Q2: 50·51/2 = 1275.
+Q3: (1+0) − (0+1) = 0 → yes.
+Q4: 1000/24 = 41.6… → 42·24 = 1008.
+Q5: Because primes must have exactly two distinct positive divisors.
+Q6: Cycle of 7: 7,9,3,1 (length 4). 105 mod 4 = 1 → 7.
+Q7: 25.
+Q8: 36 = 2²·3² → 9 factors → 36^(9/2) = 36^4.5.
+Q9: ⌊100/5⌋+⌊100/25⌋+⌊100/125⌋ = 20+4+0 = 24.
+Q10: Apply the primary formula for this topic and verify with a second method.

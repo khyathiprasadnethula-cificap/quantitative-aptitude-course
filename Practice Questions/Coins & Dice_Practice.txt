@@ -1,0 +1,37 @@
+Coins & Dice — 10 Practice Questions
+============================================================
+
+
+Q1. Prob of head in one toss?
+
+Q2. Prob of getting at least one head in 3 tosses?
+
+Q3. Sum 7 with two dice?
+
+Q4. Even number on die?
+
+Q5. Probability sum 8 two dice?
+
+Q6. Three coins two heads?
+
+Q7. Fair vs biased coin diff?
+
+Q8. Doubles on two dice?
+
+Q9. Prob of no six in 3 die rolls?
+
+Q10. Additional practice on Coins & Dice: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 1/2.
+Q2: 1−1/8=7/8.
+Q3: 6/36=1/6.
+Q4: 1/2.
+Q5: 5/36.
+Q6: 3C2/8=3/8.
+Q7: Not 1/2.
+Q8: 6/36=1/6.
+Q9: (5/6)^3.
+Q10: Apply the primary formula for this topic and verify with a second method.

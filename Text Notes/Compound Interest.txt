@@ -1,0 +1,91 @@
+Compound Interest — STUDY NOTES
+============================================================
+Module: Module 6: Simple Interest & Compound Interest
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute CI with different compounding periods
+  • Compare with SI
+
+INTRODUCTION
+------------------------------
+Compound Interest reinvests interest, growing exponentially. It's the standard for savings, mortgages, and investment returns.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Definition
+  Interest earned on previous interest too
+
+▶ Compounding frequency
+  annual, half-yearly, quarterly, monthly
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Amount: A = P(1+R/100)^T
+  • Half-yearly: P(1+R/200)^(2T)
+  • Quarterly: P(1+R/400)^(4T)
+  • Difference CI−SI (2 yrs): P(R/100)²
+  • Difference (3 yrs): P·R²(300+R)/10^6
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ For 2 yrs, CI = SI + P(R/100)²
+  ✓ Rule of 72: doubling time ≈ 72/R
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: P=10000, R=10%, T=2. CI?
+Solution: 2100.
+
+Example 2: Half-yearly at 10% for 1 yr on 1000?
+Solution: 1000·1.05²=1102.5 → CI=102.5.
+
+Example 3: Sum doubles in 5 yrs; time to become 8×?
+Solution: 2³ so 15 yrs.
+
+Example 4: CI−SI for 2 yrs, P=8000, R=5%?
+Solution: 8000·(0.05)²=20.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Not adjusting rate/frequency together
+  ✗ Confusing amount and CI
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Savings accounts, mutual funds, mortgages
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Rule of 72?
+A1. Yrs to double ≈ 72/R.
+
+Q2. Why CI > SI?
+A2. Interest on interest.
+
+Q3. Effective rate quarterly at 8%?
+A3. (1+0.02)^4 −1 ≈8.24%.
+
+Q4. Sum doubles in n yrs CI; 4× in?
+A4. 2n.
+
+Q5. CI on ₹1 at 100% for 1 yr, ∞ compounding?
+A5. e−1 ≈1.718.
+
+QUICK SUMMARY
+------------------------------
+  ★ A=P(1+R/100)^T
+  ★ Adjust for frequency
+  ★ Rule of 72
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

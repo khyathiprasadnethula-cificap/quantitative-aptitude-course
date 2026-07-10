@@ -1,0 +1,87 @@
+Ages — STUDY NOTES
+============================================================
+Module: Module 10: Ages
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Frame linear equations from age statements
+  • Solve past/present/future age problems
+
+INTRODUCTION
+------------------------------
+Age problems test equation-formation. Read carefully; every 'was' and 'will be' shifts time.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Time shift
+  Past: age − t; Future: age + t
+
+▶ Ratio setup
+  Present ages a:b, use variables ax, bx
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Basic: Present + t = Future age
+  • Ratio equation: (ax − t)/(bx − t) = m/n  (past ratio)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Assign variables to present ages, translate word to equation
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Father is 3× son; 5 yrs ago 5×. Present?
+Solution: 3s−5=5(s−5)→2s=20→s=10, father 30.
+
+Example 2: Ratio of ages 5:7 now, sum 60. Ages?
+Solution: 5x+7x=60 → x=5 → 25,35.
+
+Example 3: A is 3 yrs older than B; product 108. Ages?
+Solution: B(B+3)=108 → B=9, A=12.
+
+Example 4: 10 yrs hence age = twice age 10 yrs back. Present?
+Solution: x+10=2(x−10) → x=30.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Wrong sign for past
+  ✗ Mixing present with ratio directly
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Insurance, HR retirement planning
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Sum-of-ages puzzle strategy?
+A1. Two linear equations.
+
+Q2. Ratio 4:5 now, difference 3?
+A2. x=3 → 12,15.
+
+Q3. If A=2B and 5 yrs ago A=3B?
+A3. A=20,B=10.
+
+Q4. Average age drops?
+A4. New joiner younger.
+
+Q5. Real: cricket team avg age example?
+A5. Common placement Q.
+
+QUICK SUMMARY
+------------------------------
+  ★ Set up equations
+  ★ Watch time shifts
+  ★ Use ratios wisely
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

@@ -1,0 +1,37 @@
+Combinations — 10 Practice Questions
+============================================================
+
+
+Q1. Committee of 3 from 10?
+
+Q2. Choose team of 5 with at least 2 women from 4M,4W?
+
+Q3. Handshakes among 10?
+
+Q4. Divide 12 into 3 groups of 4 each?
+
+Q5. At-least strategy?
+
+Q6. Diagonal count in n-gon?
+
+Q7. Handshake formula?
+
+Q8. Combinations sum?
+
+Q9. Choose 0 items?
+
+Q10. Additional practice on Combinations: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 120.
+Q2: Cases (2W3M)+(3W2M)+(4W1M)=6·4+4·6+1·4=52.
+Q3: 10C2=45.
+Q4: 12!/(4!³·3!).
+Q5: Complementary or case split.
+Q6: nC2 − n.
+Q7: nC2.
+Q8: 2^n.
+Q9: 1 (empty).
+Q10: Apply the primary formula for this topic and verify with a second method.

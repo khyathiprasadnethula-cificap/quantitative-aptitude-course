@@ -1,0 +1,127 @@
+# Power Cycles – Study Material
+
+## Learning Objectives
+
+After studying this topic, you will be able to:
+
+* Understand the concept of powers and exponents.
+* Identify repeating patterns in the last digits of powers.
+* Solve aptitude problems involving power cycles quickly.
+* Apply shortcut techniques to find unit digits.
+
+## Introduction
+
+Power cycles refer to the repeating pattern of the last digit when a number is raised to successive powers. These patterns are extremely useful in competitive exams to quickly determine the unit digit of large powers.
+
+## What is a Power Cycle?
+
+The last digit of powers repeats after a fixed number of exponents.
+
+For example:
+
+2¹ = 2
+2² = 4
+2³ = 8
+2⁴ = 16 → 6
+2⁵ = 32 → 2
+
+Pattern: **2 → 4 → 8 → 6** (repeats every 4 powers)
+
+## Common Power Cycles
+
+### Base 2
+
+Cycle: 2, 4, 8, 6
+
+### Base 3
+
+Cycle: 3, 9, 7, 1
+
+### Base 4
+
+Cycle: 4, 6
+
+### Base 5
+
+Cycle: 5
+
+### Base 6
+
+Cycle: 6
+
+### Base 7
+
+Cycle: 7, 9, 3, 1
+
+### Base 8
+
+Cycle: 8, 4, 2, 6
+
+### Base 9
+
+Cycle: 9, 1
+
+## Shortcut Method
+
+1. Identify the last digit of the base.
+2. Find the cycle length.
+3. Divide the exponent by the cycle length.
+4. Use the remainder to determine the unit digit.
+
+## Solved Example 1
+
+Find the last digit of 2¹⁵.
+
+Cycle: 2,4,8,6 (length = 4)
+
+15 ÷ 4 → remainder = 3
+
+Third number in cycle = 8
+
+Answer: **8**
+
+## Solved Example 2
+
+Find the last digit of 7²⁰.
+
+Cycle: 7,9,3,1
+
+20 ÷ 4 → remainder = 0
+
+Take the last number in the cycle.
+
+Answer: **1**
+
+## Formula Sheet
+
+* Cycle Length = Number of repeating last digits.
+* If remainder = 0, take the last element of the cycle.
+
+## Shortcut Techniques
+
+* Memorize cycles for digits 2–9.
+* Bases ending in 0, 1, 5, and 6 always have the same unit digit.
+* Reduce the base to its last digit before solving.
+
+## Real-World Applications
+
+* Cryptography
+* Computer algorithms
+* Modular arithmetic
+* Coding interviews
+* Competitive examinations
+
+## Placement Interview Questions
+
+1. What is a power cycle?
+2. Why do power cycles repeat?
+3. What is the cycle length of 2?
+4. What is the unit digit of 3¹⁰?
+5. How do you solve large exponent problems quickly?
+
+## Quick Summary
+
+* Power cycles help find the last digit of large powers.
+* Most cycles repeat every 2 or 4 terms.
+* Memorizing common cycles greatly improves speed.
+* Frequently asked in placement and aptitude tests.

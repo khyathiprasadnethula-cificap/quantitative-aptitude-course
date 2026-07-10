@@ -1,0 +1,37 @@
+Mixtures & Alligations — 10 Practice Questions
+============================================================
+
+
+Q1. Mix ₹40 & ₹60 tea → ₹50. Ratio?
+
+Q2. From 40L milk, 4L drawn, replaced with water, 3 times. Milk left?
+
+Q3. How much water to mix in 60L milk at 20% loss (SP=CP) if pure milk cost = ₹12?
+
+Q4. Two vessels 3:2 and 7:3 milk:water. Equal parts mixed?
+
+Q5. Two acid solutions 30% & 60% mixed 1:2. Final?
+
+Q6. Why alligation ratio is inverse?
+
+Q7. Milk-water replacement rule?
+
+Q8. Alligation for 3 ingredients?
+
+Q9. Real use?
+
+Q10. Additional practice on Mixtures & Alligations: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: (60−50):(50−40)=1:1.
+Q2: 40·(1−4/40)³=40·(0.9)³=29.16L.
+Q3: Set up: gain=20% via water… ratio 5:1 → 12L.
+Q4: (3/5+7/10):(2/5+3/10)=13:7.
+Q5: (30+120)/3=50%.
+Q6: Cheaper compensates more of dearer's gap.
+Q7: (1−k/V)^n.
+Q8: Pair and repeat.
+Q9: Blending fuel/oils.
+Q10: Apply the primary formula for this topic and verify with a second method.

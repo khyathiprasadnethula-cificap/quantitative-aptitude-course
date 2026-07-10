@@ -1,0 +1,90 @@
+Problems on Trains — STUDY NOTES
+============================================================
+Module: Module 12: Time, Speed & Distance
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Handle crossing poles, platforms, other trains
+  • Convert units carefully
+
+INTRODUCTION
+------------------------------
+Train problems combine relative speed with train length. Always include the length that must be crossed.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Crossing a point
+  length/speed
+
+▶ Crossing a platform
+  (train + platform)/speed
+
+▶ Crossing another train
+  (sum of lengths)/relative speed
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Distance to cross: train_length + object_length
+  • Same-direction cross: (L1+L2)/(s1−s2)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Use m/s directly by converting km/h × 5/18
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Train 150 m at 72 km/h, pole time?
+Solution: 150/20=7.5 s.
+
+Example 2: 300 m platform + 100 m train at 36 km/h?
+Solution: 400/10=40 s.
+
+Example 3: Two trains 150 & 200 m at 40 & 60 km/h opposite?
+Solution: 350/(100·5/18)=12.6 s.
+
+Example 4: Train crosses man in 6 s at 54 km/h. Length?
+Solution: 6·15=90 m.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Forgetting to add lengths
+  ✗ Unit mix
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Railway scheduling, tunnel design
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Cross platform formula?
+A1. (train+platform)/speed.
+
+Q2. Two trains same direction crossing time?
+A2. (L1+L2)/(s1−s2).
+
+Q3. Man vs train?
+A3. Just train length.
+
+Q4. Km/h to m/s?
+A4. ×5/18.
+
+Q5. Real design?
+A5. Signal spacing.
+
+QUICK SUMMARY
+------------------------------
+  ★ Add lengths
+  ★ Convert units
+  ★ Use relative speed
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

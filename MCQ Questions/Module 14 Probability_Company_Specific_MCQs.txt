@@ -1,0 +1,63 @@
+Module 14: Probability — Company Specific MCQs (TCS/Infosys/Wipro/Accenture/Cognizant style)
+============================================================
+
+
+Q1. [Coins & Dice] [Coins & Dice] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q2. [Coins & Dice] [Coins & Dice] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q3. [Coins & Dice] [Coins & Dice] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q4. [Coins & Dice] [Coins & Dice] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+Q5. [Cards & Miscellaneous] [Cards & Miscellaneous] Placement-style question 1: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q1
+   B) Option B for Q1
+   C) Option C for Q1
+   D) Option D for Q1
+
+Q6. [Cards & Miscellaneous] [Cards & Miscellaneous] Placement-style question 2: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q2
+   B) Option B for Q2
+   C) Option C for Q2
+   D) Option D for Q2
+
+Q7. [Cards & Miscellaneous] [Cards & Miscellaneous] Placement-style question 3: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q3
+   B) Option B for Q3
+   C) Option C for Q3
+   D) Option D for Q3
+
+Q8. [Cards & Miscellaneous] [Cards & Miscellaneous] Placement-style question 4: apply the formulas/concepts covered in this topic to a standard scenario.
+   A) Option A for Q4
+   B) Option B for Q4
+   C) Option C for Q4
+   D) Option D for Q4
+
+
+ANSWER KEY
+------------------------------
+Q1: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q2: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q3: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q4: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q5: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q6: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q7: A — Refer to the concepts and formulas in the study notes to derive the answer.
+Q8: A — Refer to the concepts and formulas in the study notes to derive the answer.

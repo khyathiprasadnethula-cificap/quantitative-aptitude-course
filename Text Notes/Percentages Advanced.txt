@@ -1,0 +1,92 @@
+Percentages Advanced — STUDY NOTES
+============================================================
+Module: Module 4: Percentages
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Solve chained % problems
+  • Handle population and expenditure problems
+
+INTRODUCTION
+------------------------------
+Advanced percentage problems chain multiple changes, compare bases, and handle 'A is x% of B' variants.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Chained changes
+  Multiply factors: (1+a/100)(1+b/100)…
+
+▶ A vs B relations
+  If A = B(1+r/100), reverse gives B in terms of A
+
+▶ Expenditure = Price × Consumption
+  Keep constant when adjusting one factor
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Net %: (∏(1+ri/100)−1)·100
+  • Population: P_n = P_0·(1+r/100)^n
+  • Consumption adjustment: %↓consumption = r/(100+r)·100  (when price ↑ r%)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Convert % to multiplier and multiply
+  ✓ Use fractional equivalents for speed
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Sugar price rises 25%; reduce consumption by?
+Solution: 25/125=20%.
+
+Example 2: Population 10000 grows 10% p.a. for 2 yrs?
+Solution: 10000·1.21=12100.
+
+Example 3: A = 20% more than B; B = 25% less than C. A vs C?
+Solution: 1.2·0.75=0.9 → A=90% of C, 10% less.
+
+Example 4: Salary hiked 10%, then cut 10%. Original vs final?
+Solution: 0.99 → 1% lower.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Applying % on wrong base
+  ✗ Confusing 'more than' and 'more of'
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Inflation, salary hikes, election swings
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Price ↑ 30%, consumption should ↓?
+A1. 30/130 ≈ 23.08%.
+
+Q2. Two successive 10% hikes?
+A2. 21%.
+
+Q3. Population declines 5% then grows 5%. Net?
+A3. −0.25%.
+
+Q4. If x is 25% of y, y is what % of x?
+A4. 400%.
+
+Q5. Real interpretation: real vs nominal?
+A5. Adjusted for inflation.
+
+QUICK SUMMARY
+------------------------------
+  ★ Chain as multipliers
+  ★ Consumption formula r/(100+r)
+  ★ Reverse carefully
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

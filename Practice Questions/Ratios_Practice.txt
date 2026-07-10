@@ -1,0 +1,37 @@
+Ratios — 10 Practice Questions
+============================================================
+
+
+Q1. Divide 720 in 2:3:4?
+
+Q2. A:B=2:3, B:C=4:5. A:B:C?
+
+Q3. Ratio 3:5, add 2 to each → 5:7. Numbers?
+
+Q4. If a:b=2:3 and 2a+3b=39, find a?
+
+Q5. a:b=3:4, b:c=5:6, a:c?
+
+Q6. Compound ratio meaning?
+
+Q7. Split ₹500 in 2:3?
+
+Q8. Duplicate of 3:4?
+
+Q9. Why k-method?
+
+Q10. Additional practice on Ratios: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 160, 240, 320.
+Q2: 8:12:15.
+Q3: 3:5 = 3k:5k → (3k+2)/(5k+2)=5/7 → k=1.5? Solve: 21k+14=25k+10 → k=1 → 3,5.
+Q4: 2·2k+3·3k=13k=39 → k=3, a=6.
+Q5: 15:24=5:8.
+Q6: Product of ratios.
+Q7: 200,300.
+Q8: 9:16.
+Q9: Introduces a scaling variable.
+Q10: Apply the primary formula for this topic and verify with a second method.

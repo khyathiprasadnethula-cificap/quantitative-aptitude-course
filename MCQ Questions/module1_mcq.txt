@@ -1,0 +1,257 @@
+# Module 1: Number Systems - Assessment
+
+## Instructions
+
+* Total Questions: 20
+* Marks: 20
+* Time: 20 Minutes
+* Choose the correct option.
+
+---
+
+### 1.
+
+Which of the following is a prime number?
+A) 21
+B) 29
+C) 35
+D) 49
+
+**Answer:** B
+
+---
+
+### 2.
+
+Which is the only even prime number?
+A) 0
+B) 1
+C) 2
+D) 4
+
+**Answer:** C
+
+---
+
+### 3.
+
+The sum of the first 15 natural numbers is:
+A) 105
+B) 110
+C) 115
+D) 120
+
+**Answer:** D
+
+---
+
+### 4.
+
+Which divisibility rule applies to 9?
+A) Last digit is even
+B) Ends with 5
+C) Sum of digits is divisible by 9
+D) Last two digits are divisible by 4
+
+**Answer:** C
+
+---
+
+### 5.
+
+The power cycle of 2 is:
+A) 2, 4, 8, 6
+B) 2, 6, 4, 8
+C) 2, 8, 4, 6
+D) 2, 4, 6, 8
+
+**Answer:** A
+
+---
+
+### 6.
+
+Find the last digit of 2¹³.
+A) 2
+B) 4
+C) 6
+D) 8
+
+**Answer:** A
+
+---
+
+### 7.
+
+Find the last digit of 3⁸.
+A) 1
+B) 3
+C) 7
+D) 9
+
+**Answer:** A
+
+---
+
+### 8.
+
+The cycle length of the power cycle of 7 is:
+A) 2
+B) 3
+C) 4
+D) 5
+
+**Answer:** C
+
+---
+
+### 9.
+
+Find the last digit of 8⁶.
+A) 2
+B) 4
+C) 6
+D) 8
+
+**Answer:** B
+
+---
+
+### 10.
+
+The last digit of 5⁹⁹ is:
+A) 0
+B) 1
+C) 5
+D) 9
+
+**Answer:** C
+
+---
+
+### 11.
+
+What is a remainder?
+A) Product
+B) Quotient
+C) Value left after division
+D) Divisor
+
+**Answer:** C
+
+---
+
+### 12.
+
+The remainder when 17 is divided by 5 is:
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** B
+
+---
+
+### 13.
+
+The remainder cycle of powers of 2 when divided by 5 is:
+A) 2, 4, 3, 1
+B) 2, 4, 8, 6
+C) 1, 2, 3, 4
+D) 2, 3, 4, 5
+
+**Answer:** A
+
+---
+
+### 14.
+
+Find the remainder when 2¹⁰ is divided by 5.
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** D
+
+---
+
+### 15.
+
+If the exponent remainder is zero, we choose:
+A) First element
+B) Second element
+C) Third element
+D) Last element
+
+**Answer:** D
+
+---
+
+### 16.
+
+Which topic helps in finding the unit digit of very large powers?
+A) Ratios
+B) Profit & Loss
+C) Power Cycles
+D) Time and Work
+
+**Answer:** C
+
+---
+
+### 17.
+
+Which mathematical concept is mainly used in remainder cycle problems?
+A) Algebra
+B) Geometry
+C) Modular Arithmetic
+D) Statistics
+
+**Answer:** C
+
+---
+
+### 18.
+
+How many factors does a prime number have?
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** B
+
+---
+
+### 19.
+
+Which of the following pairs are co-prime?
+A) (8, 12)
+B) (9, 15)
+C) (8, 15)
+D) (12, 18)
+
+**Answer:** C
+
+---
+
+### 20.
+
+Power Cycles and Remainder Cycles are frequently asked in:
+A) History Exams
+B) Placement Aptitude Tests
+C) Geography Tests
+D) Biology Exams
+
+**Answer:** B
+
+---
+
+# Score Interpretation
+
+* **18–20:** Excellent
+* **15–17:** Very Good
+* **10–14:** Good
+* **Below 10:** Needs More Practice

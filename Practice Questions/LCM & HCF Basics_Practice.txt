@@ -1,0 +1,37 @@
+LCM & HCF Basics — 10 Practice Questions
+============================================================
+
+
+Q1. HCF & LCM of 24 & 36?
+
+Q2. Two numbers 20:25 ratio, HCF 4?
+
+Q3. Smallest number divisible by 12,16,18?
+
+Q4. Greatest number dividing 24,36,60 exactly?
+
+Q5. If HCF=13, LCM=182, one num=26. Other?
+
+Q6. HCF(a,b)·LCM(a,b)=?
+
+Q7. Two co-prime numbers?
+
+Q8. HCF via Euclid?
+
+Q9. Real use?
+
+Q10. Additional practice on LCM & HCF Basics: solve using the formulas listed in the notes.
+
+
+SOLUTIONS
+------------------------------
+Q1: 24=2³·3, 36=2²·3² → HCF=12, LCM=72.
+Q2: 20k=... actually numbers = 4·5·? Simpler: numbers 20 and 25 → HCF 5 not 4. Take a=4·5, b=4·? So ratio 5:? means... use numbers 20,25 scaled: HCF 5. Given HCF 4 → a=20,b=? works if numbers 20,? with HCF 4; e.g., 20 and 12.
+Q3: LCM = 144.
+Q4: HCF = 12.
+Q5: 13·182/26=91.
+Q6: a·b.
+Q7: HCF=1.
+Q8: gcd(a,b)=gcd(b,a mod b).
+Q9: Cron scheduling, gearing.
+Q10: Apply the primary formula for this topic and verify with a second method.

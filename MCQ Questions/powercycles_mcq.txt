@@ -1,0 +1,239 @@
+# Power Cycles - MCQ Questions
+
+### 1.
+
+What is a power cycle?
+A) A sequence of prime numbers
+B) A repeating pattern of the last digit of powers
+C) A multiplication table
+D) A divisibility rule
+
+**Answer:** B
+
+---
+
+### 2.
+
+What is the power cycle of 2?
+A) 2, 4, 6, 8
+B) 2, 4, 8, 6
+C) 2, 6, 4, 8
+D) 2, 8, 4, 6
+
+**Answer:** B
+
+---
+
+### 3.
+
+The power cycle of 3 is:
+A) 3, 6, 9, 1
+B) 3, 9, 7, 1
+C) 3, 7, 9, 1
+D) 3, 1, 9, 7
+
+**Answer:** B
+
+---
+
+### 4.
+
+What is the cycle length of the number 4?
+A) 1
+B) 2
+C) 3
+D) 4
+
+**Answer:** B
+
+---
+
+### 5.
+
+Which number has a cycle length of 1?
+A) 5
+B) 7
+C) 8
+D) 9
+
+**Answer:** A
+
+---
+
+### 6.
+
+The last digit of 5¹⁰ is:
+A) 0
+B) 5
+C) 1
+D) 6
+
+**Answer:** B
+
+---
+
+### 7.
+
+The last digit of 6²⁵ is:
+A) 6
+B) 5
+C) 2
+D) 1
+
+**Answer:** A
+
+---
+
+### 8.
+
+The power cycle of 7 is:
+A) 7, 9, 3, 1
+B) 7, 3, 9, 1
+C) 7, 1, 9, 3
+D) 7, 9, 1, 3
+
+**Answer:** A
+
+---
+
+### 9.
+
+The power cycle of 8 is:
+A) 8, 2, 4, 6
+B) 8, 4, 2, 6
+C) 8, 6, 2, 4
+D) 8, 4, 6, 2
+
+**Answer:** B
+
+---
+
+### 10.
+
+The power cycle of 9 is:
+A) 9, 3
+B) 9, 1
+C) 9, 7
+D) 9, 5
+
+**Answer:** B
+
+---
+
+### 11.
+
+Find the last digit of 2⁹.
+A) 2
+B) 4
+C) 6
+D) 8
+
+**Answer:** A
+
+---
+
+### 12.
+
+Find the last digit of 3⁶.
+A) 1
+B) 3
+C) 7
+D) 9
+
+**Answer:** D
+
+---
+
+### 13.
+
+Find the last digit of 4⁷.
+A) 4
+B) 6
+C) 8
+D) 2
+
+**Answer:** A
+
+---
+
+### 14.
+
+Find the last digit of 7⁸.
+A) 1
+B) 3
+C) 7
+D) 9
+
+**Answer:** A
+
+---
+
+### 15.
+
+Find the last digit of 8⁵.
+A) 2
+B) 4
+C) 6
+D) 8
+
+**Answer:** D
+
+---
+
+### 16.
+
+Find the last digit of 9¹⁵.
+A) 1
+B) 9
+C) 3
+D) 5
+
+**Answer:** B
+
+---
+
+### 17.
+
+If the remainder is 0 after dividing the exponent by the cycle length, which element of the cycle is chosen?
+A) First
+B) Second
+C) Third
+D) Last
+
+**Answer:** D
+
+---
+
+### 18.
+
+Before applying a power cycle, which digit should be considered?
+A) First digit
+B) Middle digit
+C) Last digit of the base
+D) Sum of digits
+
+**Answer:** C
+
+---
+
+### 19.
+
+Power cycle questions are mainly used to find:
+A) HCF
+B) LCM
+C) Unit digit
+D) Square root
+
+**Answer:** C
+
+---
+
+### 20.
+
+Power cycle concepts are commonly asked in:
+A) Geography exams
+B) Aptitude and placement tests
+C) Biology practicals
+D) Chemistry lab exams
+
+**Answer:** B

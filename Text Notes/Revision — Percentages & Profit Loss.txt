@@ -1,0 +1,59 @@
+Revision — Percentages & Profit Loss
+============================================================
+
+
+## Basics
+----------------------------------------
+Key Formulas:
+  • % change: (New−Old)/Old × 100
+  • Successive %: Net = a+b+ab/100
+  • Reverse %: Original = Final/(1+r/100)
+Shortcut Tricks:
+  ✓ 10% = /10; 5% = half of 10%; 1% = /100
+  ✓ Increase by x% then decrease by x% → net loss of x²/100 %
+  ✓ Common fraction ↔ % pairs: 1/8=12.5, 1/6≈16.67, 1/3≈33.33, 3/8=37.5
+One-liner Summary:
+  ★ Master fraction↔% pairs
+  ★ Use net formula for successive %
+
+## Percentages Advanced
+----------------------------------------
+Key Formulas:
+  • Net %: (∏(1+ri/100)−1)·100
+  • Population: P_n = P_0·(1+r/100)^n
+  • Consumption adjustment: %↓consumption = r/(100+r)·100
+Shortcut Tricks:
+  ✓ Convert % to multiplier and multiply
+  ✓ Use fractional equivalents for speed
+One-liner Summary:
+  ★ Chain as multipliers
+  ★ Consumption formula r/(100+r)
+  ★ Reverse carefully
+
+## Profit & Loss
+----------------------------------------
+Key Formulas:
+  • Profit%: (SP−CP)/CP·100
+  • Loss%: (CP−SP)/CP·100
+  • SP: CP·(1±r/100)
+  • CP: SP/(1±r/100)
+Shortcut Tricks:
+  ✓ Selling two items at same SP, one at r% profit and one at r% loss → always loss = r²/100 %
+  ✓ Gain% = (goods left/goods sold)·100 for false-weight problems
+One-liner Summary:
+  ★ % always on CP
+  ★ Same-SP trick
+  ★ Reverse from SP
+
+## Discount
+----------------------------------------
+Key Formulas:
+  • SP after discount: MP(1−d/100)
+  • Net discount: Similar to successive % formula
+  • Two discounts: d1+d2 − d1·d2/100
+Shortcut Tricks:
+  ✓ Use multiplier method to combine any number of discounts
+One-liner Summary:
+  ★ Multiplier method
+  ★ MP is base
+  ★ Chain carefully

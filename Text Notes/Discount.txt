@@ -1,0 +1,88 @@
+Discount — STUDY NOTES
+============================================================
+Module: Module 5: Profit & Loss
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Handle marked price vs SP
+  • Chain successive discounts
+
+INTRODUCTION
+------------------------------
+Discount = reduction on marked price. It links MP, SP, and net profit for a retailer.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Marked price
+  Label price before discount
+
+▶ Successive discounts
+  Multiply (1−d/100) factors
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • SP after discount: MP(1−d/100)
+  • Net discount: Similar to successive % formula
+  • Two discounts: d1+d2 − d1·d2/100
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Use multiplier method to combine any number of discounts
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: MP=800, discount 25%. SP?
+Solution: 600.
+
+Example 2: Successive discounts 10% & 20%?
+Solution: 28%.
+
+Example 3: MP=500, two discounts 20% & 10%. SP?
+Solution: 500·0.8·0.9=360.
+
+Example 4: Discount 20%, still 25% profit. MP:CP?
+Solution: MP·0.8=CP·1.25 → MP:CP=125:80=25:16.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Adding discounts
+  ✗ Confusing SP with MP
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Sale seasons, coupon stacking, B2B rebates
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Two successive 10% discounts?
+A1. 19%.
+
+Q2. MP is 40% above CP; discount 20%. Profit?
+A2. 1.4·0.8−1=12%.
+
+Q3. Best of two: 25% or 10%+15%?
+A3. 25% (10+15−1.5=23.5).
+
+Q4. Discount base?
+A4. MP.
+
+Q5. Retailer strategy?
+A5. High MP with discount signals value.
+
+QUICK SUMMARY
+------------------------------
+  ★ Multiplier method
+  ★ MP is base
+  ★ Chain carefully
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

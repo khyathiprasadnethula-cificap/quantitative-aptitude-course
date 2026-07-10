@@ -1,0 +1,106 @@
+# Remainder Cycles - Practice Questions
+
+### 1.
+
+Find the remainder when the following numbers are divided by the given divisor:
+
+a) 2¹⁵ ÷ 5
+
+b) 3¹⁰ ÷ 7
+
+c) 7⁹ ÷ 5
+
+---
+
+### 2.
+
+Write the remainder cycle for:
+
+a) Powers of 2 when divided by 5
+
+b) Powers of 3 when divided by 7
+
+Also mention the cycle length in each case.
+
+---
+
+### 3.
+
+Find the remainder when:
+
+a) 2²² is divided by 5
+
+b) 5¹⁷ is divided by 3
+
+c) 4¹³ is divided by 7
+
+---
+
+### 4.
+
+A student wants to find the remainder of 2¹⁰⁰ when divided by 5.
+
+Use the remainder cycle method and show all the steps.
+
+---
+
+### 5.
+
+Determine the remainder when:
+
+a) 3²⁵ is divided by 7
+
+b) 8¹⁸ is divided by 5
+
+c) 9²⁷ is divided by 4
+
+---
+
+### 6.
+
+Find the remainder when the following are divided:
+
+a) 6¹² ÷ 7
+
+b) 11⁹ ÷ 6
+
+c) 12¹⁵ ÷ 7
+
+(Hint: Consider only the remainder of the base first.)
+
+---
+
+### 7.
+
+Explain the following terms with one example each:
+
+* Remainder
+* Remainder Cycle
+* Cycle Length
+* Modular Arithmetic
+
+---
+
+### 8.
+
+A coding platform asks you to find the remainder of 7⁵⁰ when divided by 5 without calculating the entire value.
+
+Solve the problem using the remainder cycle method.
+
+---
+
+### 9.
+
+A cybersecurity algorithm requires finding the remainder of 3⁴⁰ when divided by 7.
+
+Find the answer using the repeating remainder pattern.
+
+---
+
+### 10.
+
+A competitive exam asks:
+
+"What is the remainder when 2⁵⁰ is divided by 5?"
+
+Solve the problem step by step using the remainder cycle technique and explain your reasoning.

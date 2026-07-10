@@ -1,0 +1,87 @@
+Mixtures & Alligations — STUDY NOTES
+============================================================
+Module: Module 8: Mixtures & Alligations
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Compute mix ratio for target concentration
+  • Apply repeated replacement formula
+
+INTRODUCTION
+------------------------------
+Alligation is a visual shortcut to compute the ratio in which two ingredients (of different strengths) must be mixed.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Alligation rule
+  Ratio = |Mean−Cheaper|:|Dearer−Mean| (inverse)
+
+▶ Repeated replacement
+  Fraction remaining = (1 − k/V)^n after n replacements
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Alligation: Cheap:Dear = (Dear−Mean):(Mean−Cheap)
+  • Replacement: Pure_left = V·(1−k/V)^n
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Draw the alligation cross: mean in middle, take diagonal differences
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Mix ₹40 & ₹60 tea → ₹50. Ratio?
+Solution: (60−50):(50−40)=1:1.
+
+Example 2: From 40L milk, 4L drawn, replaced with water, 3 times. Milk left?
+Solution: 40·(1−4/40)³=40·(0.9)³=29.16L.
+
+Example 3: How much water to mix in 60L milk at 20% loss (SP=CP) if pure milk cost = ₹12?
+Solution: Set up: gain=20% via water… ratio 5:1 → 12L.
+
+Example 4: Two vessels 3:2 and 7:3 milk:water. Equal parts mixed?
+Solution: (3/5+7/10):(2/5+3/10)=13:7.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Reversing the alligation ratio
+  ✗ Wrong sign in differences
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Metallurgy, chemistry dosing, coffee blends
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Two acid solutions 30% & 60% mixed 1:2. Final?
+A1. (30+120)/3=50%.
+
+Q2. Why alligation ratio is inverse?
+A2. Cheaper compensates more of dearer's gap.
+
+Q3. Milk-water replacement rule?
+A3. (1−k/V)^n.
+
+Q4. Alligation for 3 ingredients?
+A4. Pair and repeat.
+
+Q5. Real use?
+A5. Blending fuel/oils.
+
+QUICK SUMMARY
+------------------------------
+  ★ Alligation cross
+  ★ Replacement formula
+  ★ Inverse ratio
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

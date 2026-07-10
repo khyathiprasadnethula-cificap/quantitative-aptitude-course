@@ -1,0 +1,92 @@
+Combinations — STUDY NOTES
+============================================================
+Module: Module 13: Permutations & Combinations
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Select items under constraints
+  • Use identities to simplify
+
+INTRODUCTION
+------------------------------
+Combinations count selections regardless of order.
+
+KEY CONCEPTS
+------------------------------
+
+▶ nCr
+  n!/(r!(n−r)!)
+
+▶ Complementary
+  At least = total − none
+
+▶ Group split
+  Divide n into groups
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Combinations: nCr
+  • Sum: ΣnCr = 2^n
+  • Pascal: nCr = (n−1)C(r−1)+(n−1)Cr
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Use complementary for 'at least' problems
+  ✓ Split into cases when constraints apply
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Committee of 3 from 10?
+Solution: 120.
+
+Example 2: Choose team of 5 with at least 2 women from 4M,4W?
+Solution: Cases (2W3M)+(3W2M)+(4W1M)=6·4+4·6+1·4=52.
+
+Example 3: Handshakes among 10?
+Solution: 10C2=45.
+
+Example 4: Divide 12 into 3 groups of 4 each?
+Solution: 12!/(4!³·3!).
+
+COMMON MISTAKES
+------------------------------
+  ✗ Order confusion
+  ✗ Missing at-least case
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Team selection, feature toggles, sampling
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. At-least strategy?
+A1. Complementary or case split.
+
+Q2. Diagonal count in n-gon?
+A2. nC2 − n.
+
+Q3. Handshake formula?
+A3. nC2.
+
+Q4. Combinations sum?
+A4. 2^n.
+
+Q5. Choose 0 items?
+A5. 1 (empty).
+
+QUICK SUMMARY
+------------------------------
+  ★ Order-free
+  ★ Use identities
+  ★ Cases for constraints
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.

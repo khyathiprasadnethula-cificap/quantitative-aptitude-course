@@ -1,0 +1,123 @@
+# Remainder Cycles – Study Material
+
+## Learning Objectives
+
+After completing this topic, you will be able to:
+
+* Understand the concept of remainder cycles.
+* Find remainders of large powers using cyclicity.
+* Apply modular arithmetic to aptitude problems.
+* Solve remainder-based questions quickly using shortcut methods.
+
+## Introduction
+
+A remainder cycle is the repeating pattern of remainders obtained when powers of a number are divided by a fixed divisor. Understanding these cycles helps solve problems involving very large exponents efficiently.
+
+## What is a Remainder?
+
+The remainder is the value left after division.
+
+Example:
+17 ÷ 5 = 3 remainder 2
+
+Hence, the remainder is **2**.
+
+## Remainder Cycles
+
+When powers of a number are divided by a fixed divisor, the remainders often repeat in a cycle.
+
+Example:
+Find the remainders when powers of 2 are divided by 5.
+
+2¹ = 2 → remainder 2
+
+2² = 4 → remainder 4
+
+2³ = 8 → remainder 3
+
+2⁴ = 16 → remainder 1
+
+2⁵ = 32 → remainder 2
+
+Cycle: **2, 4, 3, 1**
+
+Cycle Length = 4
+
+## Steps to Solve Remainder Cycle Problems
+
+1. Find the repeating cycle of remainders.
+2. Determine the cycle length.
+3. Divide the exponent by the cycle length.
+4. Use the remainder to locate the required remainder in the cycle.
+5. If the remainder is 0, choose the last element of the cycle.
+
+## Important Formula
+
+If exponent ÷ cycle length gives remainder 0,
+then use the last value of the cycle.
+
+## Shortcut Techniques
+
+* Memorize common remainder cycles.
+* Use modular arithmetic to simplify calculations.
+* Reduce large exponents using cycle length.
+
+## Solved Example 1
+
+Find the remainder when 2¹⁰ is divided by 5.
+
+Cycle: 2, 4, 3, 1
+
+Cycle Length = 4
+
+10 ÷ 4 = remainder 2
+
+Second element = 4
+
+Answer: **4**
+
+## Solved Example 2
+
+Find the remainder when 3⁷ is divided by 7.
+
+3¹ → 3
+
+3² → 2
+
+3³ → 6
+
+3⁴ → 4
+
+3⁵ → 5
+
+3⁶ → 1
+
+Cycle Length = 6
+
+7 ÷ 6 = remainder 1
+
+Answer: **3**
+
+## Real-World Applications
+
+* Cryptography
+* Computer Science
+* Data Encryption
+* Programming Contests
+* Number Theory
+
+## Placement Interview Questions
+
+1. What is modular arithmetic?
+2. What is a remainder cycle?
+3. Why do remainder cycles repeat?
+4. How do you solve large exponent remainder problems?
+5. What is the importance of cycle length?
+
+## Quick Summary
+
+* Remainder cycles simplify large exponent calculations.
+* Identify the repeating pattern first.
+* Use the cycle length to reduce the exponent.
+* Apply modular arithmetic for faster solutions.
+* Frequently asked in placement aptitude tests.

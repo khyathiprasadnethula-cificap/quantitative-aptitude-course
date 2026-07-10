@@ -1,0 +1,90 @@
+Cards & Miscellaneous — STUDY NOTES
+============================================================
+Module: Module 14: Probability
+
+
+LEARNING OBJECTIVES
+------------------------------
+  • Handle card deck problems
+  • Solve mixed probability MCQs
+
+INTRODUCTION
+------------------------------
+A deck of 52 cards has 4 suits × 13 ranks. Understanding structure speeds up card probability.
+
+KEY CONCEPTS
+------------------------------
+
+▶ Deck
+  4 suits (♠♥♦♣), 13 ranks, 12 face cards (J,Q,K)
+
+▶ Conditional
+  P(A|B)=P(A∩B)/P(B)
+
+▶ Bayes'
+  P(A|B)=P(B|A)P(A)/P(B)
+
+
+IMPORTANT FORMULAS
+------------------------------
+  • Drawing k from n: nCk
+  • Union: P(A∪B)=P(A)+P(B)−P(A∩B)
+
+SHORTCUT TECHNIQUES
+------------------------------
+  ✓ Count cards in category: 13 per suit, 4 per rank, 12 face cards
+
+SOLVED EXAMPLES
+------------------------------
+
+Example 1: Prob of drawing an ace?
+Solution: 4/52=1/13.
+
+Example 2: Prob of a spade OR king?
+Solution: 13/52+4/52−1/52=16/52.
+
+Example 3: Two cards, both queens?
+Solution: 4/52·3/51=1/221.
+
+Example 4: Face card?
+Solution: 12/52=3/13.
+
+COMMON MISTAKES
+------------------------------
+  ✗ Double counting overlaps
+  ✗ Ignoring order without replacement
+
+REAL WORLD APPLICATIONS
+------------------------------
+  • Poker odds, insurance, medical testing (Bayes)
+
+PLACEMENT / INTERVIEW QUESTIONS
+------------------------------
+
+Q1. Bayes' theorem?
+A1. P(A|B)=P(B|A)P(A)/P(B).
+
+Q2. Prob(red king)?
+A2. 2/52.
+
+Q3. Prob of hearts flush from 5-card hand?
+A3. 13C5/52C5.
+
+Q4. Conditional example?
+A4. Medical test positive rate.
+
+Q5. Prob of drawing a card > 10?
+A5. 16/52 including face+10.
+
+QUICK SUMMARY
+------------------------------
+  ★ Deck structure
+  ★ Union formula
+  ★ Bayes for reversed conditionals
+
+PLACEMENT TIPS
+------------------------------
+  • Read the question twice before starting.
+  • Track units and bases carefully.
+  • Prefer shortcut methods in timed rounds.
+  • Verify with a second approach when time permits.
